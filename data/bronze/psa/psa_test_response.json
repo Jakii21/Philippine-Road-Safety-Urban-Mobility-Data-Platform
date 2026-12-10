@@ -1,0 +1,57 @@
+{
+    "class": "dataset",
+    "label": "TABLE 17.9 Road Crash Incidents in Metro Manila: 2018 to 2024 by Characteristics and Year",
+    "source": "Metropolitan Manila Development Authority, Metro Manila Accident Recording and Analysis System (MMARAS)",
+    "updated": "2026-12-10T14:18:52.3288209+08:00",
+    "id": [
+        "Characteristics",
+        "Year"
+    ],
+    "size": [
+        5,
+        2
+    ],
+    "dimension": {
+        "Characteristics": {
+            "label": "Characteristics",
+            "category": {
+                "index": {
+                    "0": 0,
+                    "1": 1,
+                    "2": 2,
+                    "3": 3,
+                    "60": 4
+                },
+                "label": {
+                    "0": "Number of Road Crash Incidents/Cases",
+                    "1": "..Fatal",
+                    "2": "..Non Fatal Injury",
+                    "3": "..Damage to Property",
+                    "60": "Fatalities"
+                }
+            }
+        },
+        "Year": {
+            "label": "Year",
+            "category": {
+                "index": {
+                    "5": 0,
+                    "6": 1
+                },
+                "label": {
+                    "5": "2023",
+                    "6": "2024"
+                }
+            }
+        }
+    },
+    "value": [
+        1.0
+    ],
+    "role": {
+        "time": [
+            "Year"
+        ]
+    },
+    "version": "2.0"
+}
