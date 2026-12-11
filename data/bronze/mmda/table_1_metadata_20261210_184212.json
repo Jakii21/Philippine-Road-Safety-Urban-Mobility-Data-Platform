@@ -1,0 +1,21 @@
+{
+    "source_name": "MMDA AADT Report",
+    "source_url": "https://cpbrd.congress.gov.ph/wp-content/uploads/2024/10/FF2024-38-Metro-Manila-Annual-Average-Daily-Traffic.pdf",
+    "source_file": "MMDA AADT Report.pdf",
+    "report_title": "Metropolitan Manila Annual Average Daily Traffic Statistics: 2013-2023",
+    "table_number": 1,
+    "table_description": "AADT by Major Thoroughfare",
+    "source_page": 1,
+    "extracted_at": "2026-12-10T18:42:12.892378",
+    "extracted_records": 21,
+    "columns": [
+        "road_class",
+        "thoroughfare",
+        "aadt_2013",
+        "aadt_2023",
+        "growth_volume",
+        "growth_percentage"
+    ],
+    "extraction_method": "pdfplumber",
+    "data_layer": "Bronze"
+}
