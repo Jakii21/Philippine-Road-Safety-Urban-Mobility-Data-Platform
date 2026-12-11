@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Local environment
+.env
+
+# Large raw OSM snapshots and derived GeoJSON (downloaded/generated locally)
+*.pbf
+*.part
+data/bronze/openstreetmap/**/*.geojson
+
+# OS / editor
+.DS_Store
+Thumbs.db

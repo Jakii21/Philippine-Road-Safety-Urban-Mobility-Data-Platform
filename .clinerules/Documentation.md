@@ -1,3 +1,3 @@
 - Create a separate md file for your documentation of every steps or phase etc. you make 
-- Always align to the Objective and Goals
-- NOTE. Because of multiple request it results to The PSA server recently returned Error 525. We should avoid unnecessary requests while that issue persists.
+- Simplest thing that works, and don’t overcomplicate.
+- After a deploy it checks the live site. “Done” without proof doesn’t count.

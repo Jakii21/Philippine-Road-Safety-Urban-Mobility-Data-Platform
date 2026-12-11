@@ -1,0 +1,19 @@
+{
+    "source_name": "OpenStreetMap Philippines extract (Geofabrik)",
+    "source_url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+    "source_page": "https://download.geofabrik.de/asia/philippines/index.html",
+    "source_file": "philippines-latest.osm.pbf",
+    "source_path": "data\\bronze\\openstreetmap\\philippines\\retrieved_at=2026-12-11\\philippines-latest.osm.pbf",
+    "retrieved_at": "2026-12-11T17:19:35.863407+08:00",
+    "http_last_modified": "Thu, 10 Dec 2026 23:51:30 GMT",
+    "content_length": "616693704",
+    "file_size_bytes": 616693704,
+    "sha256": "7d01504f16cdcb29cdca11a28d878e04d4cea1bc65af0e23cf3e0b979bb046d1",
+    "format": "PBF (Protocolbuffer Binary Format)",
+    "license": "Open Database License (ODbL) 1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "data_layer": "Bronze",
+    "download_method": "HTTP GET streaming via requests",
+    "notes": "Raw Geofabrik Philippines snapshot preserved unmodified. Do not commit this file to GitHub (see .gitignore)."
+}

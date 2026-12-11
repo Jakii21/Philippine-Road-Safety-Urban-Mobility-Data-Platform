@@ -1,0 +1,21 @@
+{
+    "source": "PSA OpenSTAT",
+    "dataset": "TABLE 17.9 Road Crash Incidents in Metro Manila",
+    "api_url": "https://openstat.psa.gov.ph:443/PXWeb/api/v1/en/DB/3S/C17/0081H2BRCI0.px",
+    "extracted_at": "2026-12-11T17:55:38.385796+08:00",
+    "format": "csv",
+    "characteristics": [
+        "0"
+    ],
+    "years": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+    ],
+    "csv_file": "psa_road_crashes_20261211_175538.csv",
+    "extraction_status": "success"
+}

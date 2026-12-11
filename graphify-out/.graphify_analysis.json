@@ -1,0 +1,345 @@
+{
+  "communities": {
+    "0": [
+      "ingestion_mmda_extract_aadt_tables",
+      "ingestion_mmda_extract_aadt_tables_collect_candidates",
+      "ingestion_mmda_extract_aadt_tables_extract_rows",
+      "ingestion_mmda_extract_aadt_tables_load_records",
+      "ingestion_mmda_extract_aadt_tables_normalize",
+      "ingestion_mmda_extract_aadt_tables_rationale_1",
+      "ingestion_mmda_extract_aadt_tables_rationale_113",
+      "ingestion_mmda_extract_aadt_tables_rationale_188",
+      "ingestion_mmda_extract_aadt_tables_rationale_285",
+      "ingestion_mmda_extract_aadt_tables_rationale_319",
+      "ingestion_mmda_extract_aadt_tables_rationale_348",
+      "ingestion_mmda_extract_aadt_tables_rationale_361",
+      "ingestion_mmda_extract_aadt_tables_row_candidates",
+      "ingestion_mmda_extract_aadt_tables_row_candidates_pct_match",
+      "ingestion_mmda_extract_aadt_tables_save_table_bronze",
+      "ingestion_mmda_extract_aadt_tables_solve",
+      "ingestion_mmda_extract_aadt_tables_sums_ok",
+      "ingestion_mmda_extract_aadt_tables_to_float",
+      "ingestion_mmda_extract_aadt_tables_validate_rows",
+      "ingestion_mmda_save_table_4_bronze",
+      "ingestion_mmda_save_table_4_bronze_rationale_1",
+      "ingestion_mmda_save_table_5_bronze",
+      "ingestion_mmda_save_table_5_bronze_rationale_1",
+      "ingestion_mmda_save_table_6_bronze",
+      "ingestion_mmda_save_table_6_bronze_rationale_1",
+      "ingestion_mmda_save_table_7_bronze",
+      "ingestion_mmda_save_table_7_bronze_rationale_1",
+      "itertools"
+    ],
+    "1": [
+      "argparse",
+      "datetime",
+      "hashlib",
+      "ingestion_osm_download_philippines_pbf",
+      "ingestion_osm_download_philippines_pbf_build_metadata",
+      "ingestion_osm_download_philippines_pbf_download_pbf",
+      "ingestion_osm_download_philippines_pbf_main",
+      "ingestion_osm_download_philippines_pbf_py_path",
+      "ingestion_osm_download_philippines_pbf_rationale_1",
+      "ingestion_osm_download_philippines_pbf_rationale_74",
+      "ingestion_osm_extract_metro_manila_main",
+      "ingestion_osm_osm_common",
+      "ingestion_osm_osm_common_find_latest_pbf",
+      "ingestion_osm_osm_common_iso_now",
+      "ingestion_osm_osm_common_local_now",
+      "ingestion_osm_osm_common_py_path",
+      "ingestion_osm_osm_common_rationale_1",
+      "ingestion_osm_osm_common_relative_to_project",
+      "ingestion_osm_osm_common_retrieval_dir",
+      "ingestion_osm_osm_common_sha256_file",
+      "ingestion_osm_osm_common_timestamp",
+      "ingestion_osm_osm_common_write_json",
+      "ingestion_osm_run_osm_ingestion",
+      "ingestion_osm_run_osm_ingestion_main",
+      "ingestion_osm_run_osm_ingestion_rationale_1",
+      "ingestion_osm_validate_osm_validate_download",
+      "sys"
+    ],
+    "2": [
+      "gc",
+      "importlib_metadata",
+      "ingestion_osm_extract_metro_manila",
+      "ingestion_osm_extract_metro_manila_existing_outputs_valid",
+      "ingestion_osm_extract_metro_manila_extract",
+      "ingestion_osm_extract_metro_manila_geojsonwriter",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_abort",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_close",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_init",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_write",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_init",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_node",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_way",
+      "ingestion_osm_extract_metro_manila_osmium_version",
+      "ingestion_osm_extract_metro_manila_py_counter",
+      "ingestion_osm_extract_metro_manila_py_path",
+      "ingestion_osm_extract_metro_manila_rationale_1",
+      "ingestion_osm_extract_metro_manila_rationale_236",
+      "ingestion_osm_extract_metro_manila_rationale_72",
+      "ingestion_osm_extract_metro_manila_write_summary",
+      "ingestion_osm_osm_common_in_bbox",
+      "ingestion_osm_osm_common_retrieval_date_for",
+      "ingestion_osm_osm_common_stop_kind",
+      "osmium",
+      "tempfile"
+    ],
+    "3": [
+      "ingestion_mmda_analyze_table_1",
+      "ingestion_mmda_extract_table_3_test",
+      "ingestion_mmda_extract_table_3_test_group_words_by_row",
+      "ingestion_mmda_extract_table_3_test_inspect_table_3_words",
+      "ingestion_mmda_extract_table_3_test_rationale_20",
+      "ingestion_mmda_extract_table_3_test_rationale_56",
+      "ingestion_mmda_inspect_page_2",
+      "ingestion_mmda_inspect_page_2_inspect_page_2",
+      "ingestion_mmda_inspect_pdf",
+      "ingestion_mmda_inspect_pdf_inspect_table_1",
+      "ingestion_mmda_inspect_table_2",
+      "ingestion_mmda_inspect_table_2_inspect_table_2",
+      "ingestion_mmda_inspect_table_3",
+      "ingestion_mmda_inspect_table_3_inspect_table_3",
+      "ingestion_mmda_run_analysis",
+      "ingestion_mmda_validate_table_1",
+      "ingestion_mmda_validate_table_1_validate_table_1",
+      "ingestion_mmda_validate_table_2",
+      "ingestion_mmda_validate_table_2_to_number",
+      "ingestion_mmda_validate_table_2_validate_table_2",
+      "pathlib",
+      "pdfplumber"
+    ],
+    "4": [
+      "csv",
+      "ingestion_mmda_save_table_1_bronze",
+      "ingestion_mmda_save_table_1_bronze_save_table_1_bronze",
+      "ingestion_mmda_save_table_2_bronze",
+      "ingestion_mmda_save_table_2_bronze_save_table_2_bronze",
+      "ingestion_psa_inspect_test_response",
+      "ingestion_psa_inspect_test_response_inspect_response",
+      "ingestion_run_ingestion",
+      "ingestion_run_ingestion_build_manifest",
+      "ingestion_run_ingestion_collect_outputs",
+      "ingestion_run_ingestion_describe_output",
+      "ingestion_run_ingestion_main",
+      "ingestion_run_ingestion_print_summary",
+      "ingestion_run_ingestion_py_path",
+      "ingestion_run_ingestion_rationale_1",
+      "ingestion_run_ingestion_rationale_148",
+      "ingestion_run_ingestion_run_script",
+      "json",
+      "subprocess"
+    ],
+    "5": [
+      "collections",
+      "ijson",
+      "ingestion_osm_osm_common_bbox_polygon",
+      "ingestion_osm_validate_osm",
+      "ingestion_osm_validate_osm_latest_extract_dir",
+      "ingestion_osm_validate_osm_latest_metadata",
+      "ingestion_osm_validate_osm_main",
+      "ingestion_osm_validate_osm_py_counter",
+      "ingestion_osm_validate_osm_py_path",
+      "ingestion_osm_validate_osm_rationale_1",
+      "ingestion_osm_validate_osm_validate",
+      "ingestion_osm_validate_osm_validate_known_roads",
+      "ingestion_osm_validate_osm_validate_roads",
+      "ingestion_osm_validate_osm_validate_stops",
+      "ingestion_osm_validate_osm_validate_summary",
+      "shapely_geometry"
+    ],
+    "6": [
+      "importlib_util",
+      "ingestion_mmda_validate_table_3",
+      "ingestion_mmda_validate_table_3_to_number",
+      "ingestion_mmda_validate_table_3_validate_table_3",
+      "ingestion_mmda_validate_table_4",
+      "ingestion_mmda_validate_table_4_to_number",
+      "ingestion_mmda_validate_table_4_validate_table_4",
+      "ingestion_mmda_validate_table_5",
+      "ingestion_mmda_validate_table_5_to_number",
+      "ingestion_mmda_validate_table_5_validate_table_5",
+      "ingestion_mmda_validate_table_6",
+      "ingestion_mmda_validate_table_6_to_number",
+      "ingestion_mmda_validate_table_6_validate_table_6",
+      "ingestion_mmda_validate_table_7",
+      "ingestion_mmda_validate_table_7_to_number",
+      "ingestion_mmda_validate_table_7_validate_table_7"
+    ],
+    "7": [
+      "ingestion_psa_extract_psa",
+      "ingestion_psa_extract_psa_build_payload",
+      "ingestion_psa_extract_psa_request_psa_data",
+      "ingestion_psa_extract_psa_run_ingestion",
+      "ingestion_psa_extract_psa_save_raw_data",
+      "ingestion_psa_inspect_metadata",
+      "ingestion_psa_inspect_metadata_inspect_metadata",
+      "ingestion_psa_test_api_request",
+      "ingestion_psa_test_api_request_test_api_request",
+      "ingestion_psa_test_csv_response",
+      "ingestion_psa_test_csv_response_test_csv_request",
+      "os",
+      "requests",
+      "time"
+    ],
+    "8": [
+      "ingestion_mmda_save_table_3_bronze",
+      "ingestion_mmda_save_table_3_bronze_extract_table_3_rows",
+      "ingestion_mmda_save_table_3_bronze_parse_num",
+      "ingestion_mmda_save_table_3_bronze_rationale_33",
+      "ingestion_mmda_save_table_3_bronze_save_table_3_bronze",
+      "ingestion_mmda_save_table_3_bronze_to_number",
+      "ingestion_mmda_save_table_3_bronze_validate_rows",
+      "re"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11904761904761904,
+    "1": 0.18518518518518517,
+    "2": 0.13538461538461538,
+    "3": 0.1645021645021645,
+    "4": 0.19883040935672514,
+    "5": 0.25,
+    "6": 0.16666666666666666,
+    "7": 0.27472527472527475,
+    "8": 0.4642857142857143
+  },
+  "gods": [
+    {
+      "id": "ingestion_osm_extract_metro_manila_extract",
+      "label": "extract()",
+      "degree": 23
+    },
+    {
+      "id": "ingestion_osm_download_philippines_pbf_download_pbf",
+      "label": "download_pbf()",
+      "degree": 16
+    },
+    {
+      "id": "ingestion_osm_osm_common_sha256_file",
+      "label": "sha256_file()",
+      "degree": 12
+    },
+    {
+      "id": "ingestion_osm_validate_osm_validate",
+      "label": "validate()",
+      "degree": 12
+    },
+    {
+      "id": "ingestion_osm_osm_common_relative_to_project",
+      "label": "relative_to_project()",
+      "degree": 10
+    },
+    {
+      "id": "ingestion_mmda_extract_aadt_tables_save_table_bronze",
+      "label": "save_table_bronze()",
+      "degree": 9
+    },
+    {
+      "id": "ingestion_osm_extract_metro_manila_geojsonwriter",
+      "label": "GeoJSONWriter",
+      "degree": 8
+    },
+    {
+      "id": "ingestion_osm_osm_common_find_latest_pbf",
+      "label": "find_latest_pbf()",
+      "degree": 8
+    },
+    {
+      "id": "ingestion_osm_extract_metro_manila_existing_outputs_valid",
+      "label": "existing_outputs_valid()",
+      "degree": 7
+    },
+    {
+      "id": "ingestion_mmda_extract_aadt_tables_extract_rows",
+      "label": "extract_rows()",
+      "degree": 7
+    }
+  ],
+  "surprises": [
+    {
+      "source": "existing_outputs_valid()",
+      "target": "sha256_file()",
+      "source_files": [
+        "ingestion/osm/extract_metro_manila.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "extract()",
+      "target": "iso_now()",
+      "source_files": [
+        "ingestion/osm/extract_metro_manila.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "extract()",
+      "target": "relative_to_project()",
+      "source_files": [
+        "ingestion/osm/extract_metro_manila.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "validate()",
+      "target": "relative_to_project()",
+      "source_files": [
+        "ingestion/osm/validate_osm.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "extract()",
+      "target": "sha256_file()",
+      "source_files": [
+        "ingestion/osm/extract_metro_manila.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `extract()` connect `osm_common.py` to `pathlib`, `validate_osm.py`, `run_ingestion.py`?",
+      "why": "High betweenness centrality (0.062) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `extract()` (e.g. with `.abort()` and `.close()`) actually correct?",
+      "why": "`extract()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `extract_aadt_tables.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11904761904761904 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `save_table_bronze()` connect `extract_aadt_tables.py` to `validate_osm.py`?",
+      "why": "High betweenness centrality (0.035) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `osm_common.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13538461538461538 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

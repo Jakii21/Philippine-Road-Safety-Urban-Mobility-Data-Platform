@@ -119,3 +119,62 @@ This uses the existing `csv` import to verify the response contains actual data 
 - Per instructions, avoid unnecessary requests while this issue persists
 - All configuration changes are documented and reversible
 - The YEARS parameter maps PSA API indices to calendar years
+
+## MMDA AADT Ingestion (Tables 1-7)
+
+All seven MMDA tables from `MMDA AADT Report.pdf` have Bronze outputs in `data/bronze/mmda/` (timestamped CSV + metadata JSON per run):
+
+| Table | Content | Extractor | Validator |
+|---|---|---|---|
+| 1 | AADT by thoroughfare (radial/circumferential/other) | `ingestion/mmda/save_table_1_bronze.py` | `validate_table_1.py` |
+| 2 | AADT by vehicle type (road-class subtotals) | `ingestion/mmda/save_table_2_bronze.py` | `validate_table_2.py` |
+| 3 | AADT by vehicle type (overall) | `ingestion/mmda/save_table_3_bronze.py` | `validate_table_3.py` |
+| 4 | AADT by vehicle purpose (2017 vs 2023) | `ingestion/mmda/save_table_4_bronze.py` | `validate_table_4.py` |
+| 5 | Commonwealth Avenue by vehicle type | `ingestion/mmda/save_table_5_bronze.py` | `validate_table_5.py` |
+| 6 | EDSA by vehicle type | `ingestion/mmda/save_table_6_bronze.py` | `validate_table_6.py` |
+| 7 | Quezon Avenue by vehicle type | `ingestion/mmda/save_table_7_bronze.py` | `validate_table_7.py` |
+
+Tables 4-7 share `ingestion/mmda/extract_aadt_tables.py`: the PDF overlays multiple text layers on page 2, so rows are reconstructed from Calibri word tokens inside a fixed crop region and only written to Bronze after per-row growth-math and category-sum validation (no value is estimated).
+
+## Ingestion Runner / Manifest
+
+`ingestion/run_ingestion.py` enumerates every source and its Bronze outputs:
+
+```powershell
+# Build the manifest from existing outputs (no API calls):
+.\venv\Scripts\python.exe ingestion\run_ingestion.py
+
+# Run all MMDA extractors + validators, then write the manifest:
+.\venv\Scripts\python.exe ingestion\run_ingestion.py --run
+
+# Download/extract OSM (~590 MB PBF) and validate it:
+.\venv\Scripts\python.exe ingestion\run_ingestion.py --run --include-osm
+
+# PSA stays skipped (HTTP 525) unless explicitly requested:
+.\venv\Scripts\python.exe ingestion\run_ingestion.py --run --include-psa
+```
+
+Each run writes `data/bronze/ingestion_manifest_<timestamp>.json` recording per-source provenance (provider, dataset, extractor, validator, run status) and every Bronze output with its row count and extraction metadata.
+
+## OpenStreetMap Ingestion
+
+OpenStreetMap is ingested from the Geofabrik Philippines PBF extract and filtered to an approximate Metro Manila (NCR) bounding box. The raw PBF is preserved with a SHA-256 checksum; all `highway=*` ways intersecting the study area and public transport stop nodes inside it are written to GeoJSON with every original OSM tag preserved.
+
+| Component | Path |
+|---|---|
+| Download + checksum | `ingestion/osm/download_philippines_pbf.py` |
+| Metro Manila extraction | `ingestion/osm/extract_metro_manila.py` |
+| Full entry point | `ingestion/osm/run_osm_ingestion.py` |
+| Validator | `ingestion/osm/validate_osm.py` |
+| Shared config | `ingestion/osm/osm_common.py` |
+| Status / licensing notes | `docs/OSM_INGESTION_STATUS.md` |
+
+```powershell
+# Download (only if no snapshot exists) + extract:
+.\venv\Scripts\python.exe ingestion\osm\run_osm_ingestion.py
+
+# Validate the snapshot and extracted layers:
+.\venv\Scripts\python.exe ingestion\osm\validate_osm.py
+```
+
+Outputs land in `data/bronze/openstreetmap/philippines/retrieved_at=YYYY-MM-DD/` (raw PBF + metadata) and `data/bronze/openstreetmap/metro_manila/retrieved_at=YYYY-MM-DD/` (`roads.geojson`, `transport_stops.geojson`, `feature_summary.csv`, metadata). The raw PBF and GeoJSON files are ignored by Git; metadata is retained for provenance.

@@ -1,0 +1,9 @@
+vehicle_type,aadt_2013,aadt_2023,growth_volume,growth_percentage
+Car,272965,234439,-38526,-14.1
+PUJ,3032,1740,-1292,-42.6
+PUB,14919,3824,-11095,-74.4
+Truck,4491,2533,-1958,-43.6
+Trailer,4,110,106,2650
+Motorcycles,47192,164673,117481,248.9
+Tricycles,9,23,14,155.6
+Total,342612,407342,64730,18.9

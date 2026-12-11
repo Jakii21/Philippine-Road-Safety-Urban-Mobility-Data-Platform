@@ -33,13 +33,8 @@
 
 ## 4. Current Issue
 
-Multi-year API requests encountered:
-
-**HTTP 525 — Cloudflare SSL handshake failure**
-
-The error indicates a problem establishing the connection between Cloudflare and the PSA origin server. It does not, by itself, indicate an error in the Python extraction code.
-
-The seven-year extraction remains pending.
+**Resolved 2026-12-11:** The PSA API probe returned HTTP 200 with a valid CSV
+response (Cloudflare SSL handshake failure / HTTP 525 no longer observed).
 
 ## 5. Current Extraction Status
 
@@ -49,21 +44,42 @@ The seven-year extraction remains pending.
 | Single-year CSV test | Successful |
 | Seven-year configuration | Completed |
 | Local syntax validation | Completed |
-| Seven-year API extraction | Pending |
-| Raw seven-year CSV | Pending |
-| Seven-year data validation | Pending |
+| Seven-year API extraction | Completed 2026-12-11 |
+| Raw seven-year CSV | Completed (`psa_road_crashes_20261211_175538.csv`) |
+| Seven-year data validation | Completed |
+
+### Seven-year extraction result
+
+The API returns years as **columns** in wide format (one row per
+characteristic):
+
+| Year | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|---|
+| Road crash incidents/cases | 116,906 | 121,771 | 65,032 | 58,447 | 71,891 | 85,954 | 88,101 |
+
+Validation checks passed:
+
+- All 7 requested year columns (2018–2024) are present.
+- Every year has a positive, integer observation; no missing values.
+- No malformed records and no duplicate observations.
+- The 2023 value (85,954) matches the previously verified observation; the
+  2024 value (88,101) matches the 2026-12-11 probe.
+- Extraction metadata (`psa_metadata_20261211_175538.json`) records the
+  source, API URL, year indices, characteristic codes, and timestamp.
 
 ## 6. Next Actions
 
-When the PSA API becomes available:
+1. ~~Execute `ingestion/psa/extract_psa.py`.~~ Done 2026-12-11.
+2. ~~Confirm the API returns a valid CSV response.~~ Done 2026-12-11.
+3. ~~Check that the CSV contains all requested years, 2018–2024.~~ Done 2026-12-11.
+4. ~~Verify that every year has a valid observation.~~ Done 2026-12-11.
+5. ~~Check for missing values, malformed records, and duplicates.~~ Done 2026-12-11.
+6. ~~Preserve the original CSV response and extraction metadata.~~ Done 2026-12-11.
+7. ~~Record the extraction result before proceeding to Silver processing.~~
+   Done 2026-12-11 (this section + `docs/PSA_INGESTION_STATUS.md` updates).
 
-1. Execute `ingestion/psa/extract_psa.py`.
-2. Confirm the API returns a valid CSV response.
-3. Check that the CSV contains all requested years, 2018–2024.
-4. Verify that every year has a valid observation.
-5. Check for missing values, malformed records, and duplicates.
-6. Preserve the original CSV response and extraction metadata.
-7. Record the extraction result before proceeding to Silver processing.
+**PSA Bronze ingestion is complete.** Silver processing of the seven-year
+road-crash series is the next pipeline stage.
 
 ## 7. Important Data Handling Rules
 
@@ -71,4 +87,5 @@ When the PSA API becomes available:
 - Do not treat missing values as zero.
 - Preserve the original API response.
 - Record extraction timestamps and source information.
-- Do not consider the seven-year extraction complete until all requested years have been validated.
+- Do not consider the seven-year extraction complete until all requested
+  years have been validated.

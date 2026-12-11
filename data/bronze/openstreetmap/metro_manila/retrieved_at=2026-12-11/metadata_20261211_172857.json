@@ -1,0 +1,112 @@
+{
+    "source_name": "OpenStreetMap Philippines extract (Geofabrik)",
+    "source_url": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+    "source_file": "philippines-latest.osm.pbf",
+    "source_path": "data\\bronze\\openstreetmap\\philippines\\retrieved_at=2026-12-11\\philippines-latest.osm.pbf",
+    "source_retrieved_at": "2026-12-11T17:19:35.863407+08:00",
+    "source_last_modified": "Thu, 10 Dec 2026 23:51:30 GMT",
+    "source_size_bytes": 616693704,
+    "source_sha256": "7d01504f16cdcb29cdca11a28d878e04d4cea1bc65af0e23cf3e0b979bb046d1",
+    "license": "Open Database License (ODbL) 1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "data_layer": "Bronze",
+    "crs": "EPSG:4326 (WGS84)",
+    "extracted_at": "2026-12-11T17:44:36.861822+08:00",
+    "study_area": {
+        "name": "Metro Manila (approximate NCR bounding box)",
+        "bbox": {
+            "min_lon": 120.9,
+            "min_lat": 14.35,
+            "max_lon": 121.15,
+            "max_lat": 14.8
+        },
+        "note": "Padded bounding box, not an official administrative boundary. A way is included when its geometry intersects the box; the full way geometry is preserved."
+    },
+    "extraction_method": "pyosmium SimpleHandler streaming with a node-location index: all highway=* ways whose geometry intersects the AOI, plus public transport stop nodes inside the AOI",
+    "extraction_version": "1",
+    "osmium_version": "4.4.0",
+    "index_mode": "flex_mem",
+    "elapsed_seconds": 939.3,
+    "outputs": [
+        "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\roads.geojson",
+        "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\transport_stops.geojson",
+        "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\feature_summary.csv"
+    ],
+    "output_files": {
+        "roads.geojson": {
+            "bytes": 71863279,
+            "sha256": "477adddbf2957911afea9527eda120f8479f784415269c7e0aa78ecb782b926b"
+        },
+        "transport_stops.geojson": {
+            "bytes": 1847878,
+            "sha256": "130e08422823d620829e3a0d8725ee18e33092fc2ff63d55cb59b4c58049307b"
+        },
+        "feature_summary.csv": {
+            "bytes": 1056,
+            "sha256": "3b234e0786d8f0a9e0703a357875c6c91b3a88d4a94a9cd853b3f8fbe7686ff1"
+        }
+    },
+    "feature_counts": {
+        "roads": 218966,
+        "transport_stops": 5139,
+        "roads_by_highway": {
+            "tertiary": 8063,
+            "primary": 4749,
+            "residential": 84592,
+            "secondary": 6540,
+            "motorway": 879,
+            "trunk": 1288,
+            "unclassified": 3785,
+            "primary_link": 777,
+            "trunk_link": 331,
+            "service": 73844,
+            "footway": 22854,
+            "steps": 2473,
+            "construction": 252,
+            "pedestrian": 1567,
+            "secondary_link": 335,
+            "motorway_link": 824,
+            "tertiary_link": 156,
+            "path": 3951,
+            "cycleway": 264,
+            "track": 535,
+            "living_street": 42,
+            "corridor": 404,
+            "busway": 157,
+            "services": 7,
+            "proposed": 221,
+            "bridleway": 5,
+            "platform": 24,
+            "bus_stop": 2,
+            "elevator": 11,
+            "escape": 3,
+            "rest_area": 5,
+            "raceway": 12,
+            "emergency_bay": 6,
+            "cooridor": 2,
+            "road": 5,
+            "yes": 1
+        },
+        "transport_stops_by_kind": {
+            "public_transport=stop_position": 516,
+            "highway=bus_stop": 4120,
+            "amenity=bus_station": 60,
+            "railway=station": 49,
+            "public_transport=station": 110,
+            "public_transport=platform": 222,
+            "railway=subway_entrance": 62
+        }
+    },
+    "scan_counts": {
+        "nodes_seen": 91019408,
+        "ways_seen": 14624415,
+        "highway_ways_seen": 1631037,
+        "roads_skipped_outside_bbox": 1412071,
+        "roads_skipped_missing_locations": 0,
+        "roads_skipped_too_short": 0,
+        "roads_skipped_degenerate": 0,
+        "transport_stops_skipped_outside_bbox": 8041
+    },
+    "notes": "All values and geometries are transcribed from the source PBF - none estimated. Every original OSM tag is preserved as a GeoJSON property; geometry is the way's node sequence (LineString) in source order, and stop nodes are Points. © OpenStreetMap contributors, Open Database License (ODbL) 1.0."
+}

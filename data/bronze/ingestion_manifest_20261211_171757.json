@@ -1,0 +1,105 @@
+{
+    "generated_at": "2026-12-11T17:17:29.774413",
+    "project_root": "C:\\Users\\Aiki\\Desktop\\Philippine Road Safety & Urban Mobility Data Platform",
+    "data_layer": "Bronze",
+    "source_count": 1,
+    "sources": [
+        {
+            "source_id": "mmda_aadt_table_4",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 4",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_4_bronze.py",
+            "validator": "ingestion/mmda/validate_table_4.py",
+            "blocked_reason": null,
+            "run_status": "completed",
+            "extract_result": {
+                "script": "ingestion/mmda/save_table_4_bronze.py",
+                "status": "passed",
+                "returncode": 0,
+                "tail": [
+                    "CSV saved: C:\\Users\\Aiki\\Desktop\\Philippine Road Safety & Urban Mobility Data Platform\\data\\bronze\\mmda\\table_4_aadt_20261211_171743.csv",
+                    "Metadata saved: C:\\Users\\Aiki\\Desktop\\Philippine Road Safety & Urban Mobility Data Platform\\data\\bronze\\mmda\\table_4_metadata_20261211_171743.json",
+                    "Extracted rows: 8",
+                    "Validation: PASSED",
+                    "Extraction completed."
+                ]
+            },
+            "validate_result": {
+                "script": "ingestion/mmda/validate_table_4.py",
+                "status": "passed",
+                "returncode": 0,
+                "tail": [
+                    "Growth percentage calculations: PASSED",
+                    "Private + Public = Total: PASSED",
+                    "PUJ + UV + Taxi + PUB + Tricycles = Public: PASSED",
+                    "Known-value spot checks: PASSED",
+                    "Table 4 structural validation: PASSED"
+                ]
+            },
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_4_aadt_20261211_141131.csv",
+                    "bytes": 335,
+                    "columns": [
+                        "vehicle_purpose",
+                        "aadt_2017",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_aadt_20261211_141420.csv",
+                    "bytes": 335,
+                    "columns": [
+                        "vehicle_purpose",
+                        "aadt_2017",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_aadt_20261211_171743.csv",
+                    "bytes": 335,
+                    "columns": [
+                        "vehicle_purpose",
+                        "aadt_2017",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_metadata_20261211_141131.json",
+                    "bytes": 1285,
+                    "table_number": 4,
+                    "table_description": "AADT by Vehicle Purpose, 2017 and 2023",
+                    "extracted_at": "2026-12-11T14:11:31.641580",
+                    "extracted_records": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_metadata_20261211_141420.json",
+                    "bytes": 1285,
+                    "table_number": 4,
+                    "table_description": "AADT by Vehicle Purpose, 2017 and 2023",
+                    "extracted_at": "2026-12-11T14:14:20.254574",
+                    "extracted_records": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_metadata_20261211_171743.json",
+                    "bytes": 1285,
+                    "table_number": 4,
+                    "table_description": "AADT by Vehicle Purpose, 2017 and 2023",
+                    "extracted_at": "2026-12-11T17:17:43.497158",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 6
+        }
+    ]
+}

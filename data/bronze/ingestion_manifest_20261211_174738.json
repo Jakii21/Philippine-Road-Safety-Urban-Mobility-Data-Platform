@@ -1,0 +1,140 @@
+{
+    "generated_at": "2026-12-11T17:47:25.884695",
+    "project_root": "C:\\Users\\Aiki\\Desktop\\Philippine Road Safety & Urban Mobility Data Platform",
+    "data_layer": "Bronze",
+    "source_count": 1,
+    "sources": [
+        {
+            "source_id": "osm_philippines_metro_manila",
+            "provider": "OpenStreetMap contributors (Geofabrik Philippines extract)",
+            "dataset": "Philippines OSM extract filtered to the Metro Manila road network",
+            "original_source": "Geofabrik Philippines PBF (philippines-latest.osm.pbf)",
+            "extractor": "ingestion/osm/run_osm_ingestion.py",
+            "validator": "ingestion/osm/validate_osm.py",
+            "blocked_reason": null,
+            "run_status": "completed",
+            "extract_result": {
+                "script": "ingestion/osm/run_osm_ingestion.py",
+                "status": "passed",
+                "returncode": 0,
+                "tail": [
+                    "Existing valid extraction found; skipping re-extraction.",
+                    "Metadata: data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\metadata_20261211_172857.json",
+                    "Road features: 218,966",
+                    "Transport stops: 5,139",
+                    "Use --force-extract to rebuild."
+                ]
+            },
+            "validate_result": {
+                "script": "ingestion/osm/validate_osm.py",
+                "status": "passed",
+                "returncode": 0,
+                "tail": [
+                    "Summary CSV reconciliation: PASSED",
+                    "Known-road name checks: EDSA=yes, Quezon Avenue=yes, Commonwealth Avenue=yes",
+                    "Known major roads: PASSED",
+                    "No partial files left behind: PASSED",
+                    "OSM ingestion validation: PASSED"
+                ]
+            },
+            "outputs": [
+                {
+                    "path": "data\\bronze\\openstreetmap\\philippines\\retrieved_at=2026-12-11\\philippines-latest.osm.pbf",
+                    "bytes": 616693704,
+                    "format": "PBF"
+                },
+                {
+                    "path": "data\\bronze\\openstreetmap\\philippines\\retrieved_at=2026-12-11\\metadata.json",
+                    "bytes": 1112
+                },
+                {
+                    "path": "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\roads.geojson",
+                    "bytes": 71863279,
+                    "format": "GEOJSON"
+                },
+                {
+                    "path": "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\transport_stops.geojson",
+                    "bytes": 1847878,
+                    "format": "GEOJSON"
+                },
+                {
+                    "path": "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\feature_summary.csv",
+                    "bytes": 1056,
+                    "columns": [
+                        "layer",
+                        "category",
+                        "count"
+                    ],
+                    "data_rows": 43
+                },
+                {
+                    "path": "data\\bronze\\openstreetmap\\metro_manila\\retrieved_at=2026-12-11\\metadata_20261211_172857.json",
+                    "bytes": 4706,
+                    "extracted_at": "2026-12-11T17:44:36.861822+08:00",
+                    "feature_counts": {
+                        "roads": 218966,
+                        "transport_stops": 5139,
+                        "roads_by_highway": {
+                            "tertiary": 8063,
+                            "primary": 4749,
+                            "residential": 84592,
+                            "secondary": 6540,
+                            "motorway": 879,
+                            "trunk": 1288,
+                            "unclassified": 3785,
+                            "primary_link": 777,
+                            "trunk_link": 331,
+                            "service": 73844,
+                            "footway": 22854,
+                            "steps": 2473,
+                            "construction": 252,
+                            "pedestrian": 1567,
+                            "secondary_link": 335,
+                            "motorway_link": 824,
+                            "tertiary_link": 156,
+                            "path": 3951,
+                            "cycleway": 264,
+                            "track": 535,
+                            "living_street": 42,
+                            "corridor": 404,
+                            "busway": 157,
+                            "services": 7,
+                            "proposed": 221,
+                            "bridleway": 5,
+                            "platform": 24,
+                            "bus_stop": 2,
+                            "elevator": 11,
+                            "escape": 3,
+                            "rest_area": 5,
+                            "raceway": 12,
+                            "emergency_bay": 6,
+                            "cooridor": 2,
+                            "road": 5,
+                            "yes": 1
+                        },
+                        "transport_stops_by_kind": {
+                            "public_transport=stop_position": 516,
+                            "highway=bus_stop": 4120,
+                            "amenity=bus_station": 60,
+                            "railway=station": 49,
+                            "public_transport=station": 110,
+                            "public_transport=platform": 222,
+                            "railway=subway_entrance": 62
+                        }
+                    },
+                    "study_area": {
+                        "name": "Metro Manila (approximate NCR bounding box)",
+                        "bbox": {
+                            "min_lon": 120.9,
+                            "min_lat": 14.35,
+                            "max_lon": 121.15,
+                            "max_lat": 14.8
+                        },
+                        "note": "Padded bounding box, not an official administrative boundary. A way is included when its geometry intersects the box; the full way geometry is preserved."
+                    }
+                }
+            ],
+            "output_count": 6
+        }
+    ]
+}

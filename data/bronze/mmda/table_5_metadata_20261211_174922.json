@@ -1,0 +1,22 @@
+{
+    "source_name": "MMDA AADT Report",
+    "source_url": "https://cpbrd.congress.gov.ph/wp-content/uploads/2024/10/FF2024-38-Metro-Manila-Annual-Average-Daily-Traffic.pdf",
+    "source_file": "MMDA AADT Report.pdf",
+    "report_title": "Metropolitan Manila Annual Average Daily Traffic Statistics: 2013-2023",
+    "table_number": 5,
+    "table_description": "AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",
+    "table_title": "Table 5. Annual Average Daily Traffic in Commonwealth Avenue by Vehicle Type, 2013 and 2023",
+    "source_page": 2,
+    "extracted_at": "2026-12-11T17:49:22.459266",
+    "extracted_records": 8,
+    "columns": [
+        "vehicle_type",
+        "aadt_2013",
+        "aadt_2023",
+        "growth_volume",
+        "growth_percentage"
+    ],
+    "extraction_method": "pdfplumber word-token reconstruction (Calibri font, Table 5 crop region) with growth-math and category-sum validation",
+    "data_layer": "Bronze",
+    "notes": "pdfplumber table extractors garble this table's overlaid PDF text layers; rows reconstructed from Calibri word tokens within the table crop region. Validated before writing: per-row growth math; sum(Car+PUJ+PUB+Truck+Trailer+Motorcycles+Tricycles) == Total. All values are transcribed from the source PDF - none estimated."
+}

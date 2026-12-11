@@ -20,8 +20,8 @@ The canonical Mermaid graph is maintained in [`Final Architecture.md`](../Final%
 | Area | Current evidence | Graph status |
 |---|---|---|
 | PSA source and ingestion | Metadata is available; the extractor is configured for 2018–2024; multi-year extraction is pending because the server returned HTTP 525. | Partial |
-| MMDA source and ingestion | Table 1 and Table 2 Bronze CSV/metadata outputs exist, with validation scripts for structure and arithmetic checks. | Complete |
-| OSM / Geofabrik | Defined in the project architecture, but no OSM ingestion artifact was found in the current repository snapshot. | Planned |
+| MMDA source and ingestion | Tables 1–7 Bronze CSV/metadata outputs exist, with validation scripts for structure, growth-math and subtotal checks, plus a runner/manifest (`ingestion/run_ingestion.py`) that enumerates all sources and their outputs. | Complete |
+| OSM / Geofabrik | The Philippines PBF is downloaded with size/SHA-256 metadata and filtered to the Metro Manila bbox; 218,966 road features and 5,139 transport stops are extracted as GeoJSON and validated (geometry, feature counts, checksums, known roads). | Complete |
 | Silver Parquet layer | Required by the project design, but no Silver output was found. | Planned |
 | PostgreSQL + PostGIS | Required by the project design, but no warehouse configuration or load artifact was found. | Planned |
 | dbt transformations | Required by the project design, but no dbt project was found. | Planned |

@@ -1,0 +1,252 @@
+{
+    "generated_at": "2026-12-11T14:13:39.203456",
+    "project_root": "C:\\Users\\Aiki\\Desktop\\Philippine Road Safety & Urban Mobility Data Platform",
+    "data_layer": "Bronze",
+    "source_count": 8,
+    "sources": [
+        {
+            "source_id": "psa_road_crashes_2018_2024",
+            "provider": "Philippine Statistics Authority (PSA) OpenSTAT",
+            "dataset": "Table 17.9 - Road Crash Incidents in Metro Manila: 2018 to 2024",
+            "original_source": "MMDA / Metro Manila Accident Recording and Analysis System (MMARAS)",
+            "extractor": "ingestion/psa/Extract_psa.py",
+            "validator": null,
+            "blocked_reason": "PSA API returns HTTP 525 (Cloudflare SSL handshake failure); see docs/PSA_INGESTION_STATUS.md",
+            "run_status": "skipped_blocked",
+            "outputs": [],
+            "output_count": 0
+        },
+        {
+            "source_id": "mmda_aadt_table_1",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 1",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_1_bronze.py",
+            "validator": "ingestion/mmda/validate_table_1.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_1_aadt_20261210_184212.csv",
+                    "bytes": 1168,
+                    "columns": [
+                        "road_class",
+                        "thoroughfare",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 21
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_1_metadata_20261210_184212.json",
+                    "bytes": 743,
+                    "table_number": 1,
+                    "table_description": "AADT by Major Thoroughfare",
+                    "extracted_at": "2026-12-10T18:42:12.892378",
+                    "extracted_records": 21
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_2",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 2",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_2_bronze.py",
+            "validator": "ingestion/mmda/validate_table_2.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_2_aadt_20261210_221812.csv",
+                    "bytes": 866,
+                    "columns": [
+                        "thoroughfare",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 18
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_2_metadata_20261210_221812.json",
+                    "bytes": 728,
+                    "table_number": 2,
+                    "table_description": "AADT by Road Type and Vehicle Type",
+                    "extracted_at": "2026-12-10T22:18:12.116629",
+                    "extracted_records": 18
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_3",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 3",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_3_bronze.py",
+            "validator": "ingestion/mmda/validate_table_3.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_3_aadt_20261211_130621.csv",
+                    "bytes": 335,
+                    "columns": [
+                        "vehicle_type",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_3_metadata_20261211_130621.json",
+                    "bytes": 944,
+                    "table_number": 3,
+                    "table_description": "AADT by Vehicle Type (Overall)",
+                    "extracted_at": "2026-12-11T13:06:21.246265",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_4",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 4",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_4_bronze.py",
+            "validator": "ingestion/mmda/validate_table_4.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_4_aadt_20261211_141131.csv",
+                    "bytes": 335,
+                    "columns": [
+                        "vehicle_purpose",
+                        "aadt_2017",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_4_metadata_20261211_141131.json",
+                    "bytes": 1285,
+                    "table_number": 4,
+                    "table_description": "AADT by Vehicle Purpose, 2017 and 2023",
+                    "extracted_at": "2026-12-11T14:11:31.641580",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_5",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 5",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_5_bronze.py",
+            "validator": "ingestion/mmda/validate_table_5.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_5_aadt_20261211_141137.csv",
+                    "bytes": 306,
+                    "columns": [
+                        "vehicle_type",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_5_metadata_20261211_141137.json",
+                    "bytes": 1313,
+                    "table_number": 5,
+                    "table_description": "AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",
+                    "extracted_at": "2026-12-11T14:11:37.383428",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_6",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 6",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_6_bronze.py",
+            "validator": "ingestion/mmda/validate_table_6.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_6_aadt_20261211_141143.csv",
+                    "bytes": 303,
+                    "columns": [
+                        "vehicle_type",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_6_metadata_20261211_141143.json",
+                    "bytes": 1283,
+                    "table_number": 6,
+                    "table_description": "AADT in EDSA by Vehicle Type, 2013 and 2023",
+                    "extracted_at": "2026-12-11T14:11:43.473301",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 2
+        },
+        {
+            "source_id": "mmda_aadt_table_7",
+            "provider": "MMDA (via CPBRD Congress report PDF)",
+            "dataset": "MMDA AADT Report - Table 7",
+            "original_source": "MMDA AADT Report PDF (page 2 for Tables 4-7)",
+            "extractor": "ingestion/mmda/save_table_7_bronze.py",
+            "validator": "ingestion/mmda/validate_table_7.py",
+            "blocked_reason": null,
+            "run_status": "not_requested",
+            "outputs": [
+                {
+                    "path": "data\\bronze\\mmda\\table_7_aadt_20261211_141148.csv",
+                    "bytes": 308,
+                    "columns": [
+                        "vehicle_type",
+                        "aadt_2013",
+                        "aadt_2023",
+                        "growth_volume",
+                        "growth_percentage"
+                    ],
+                    "data_rows": 8
+                },
+                {
+                    "path": "data\\bronze\\mmda\\table_7_metadata_20261211_141148.json",
+                    "bytes": 1301,
+                    "table_number": 7,
+                    "table_description": "AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",
+                    "extracted_at": "2026-12-11T14:11:48.426606",
+                    "extracted_records": 8
+                }
+            ],
+            "output_count": 2
+        }
+    ]
+}
