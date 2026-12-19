@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_road_safety_analytics_models_staging_stg_mmda_aadt_observations_sql", "label": "stg_mmda__aadt_observations.sql", "file_type": "code", "source_file": "road_safety_analytics/models/staging/stg_mmda__aadt_observations.sql", "source_location": null}], "edges": []}

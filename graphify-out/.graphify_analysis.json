@@ -1,6 +1,265 @@
 {
   "communities": {
     "0": [
+      "pandas",
+      "processing_bronze_export_silver_for_inspection",
+      "processing_bronze_export_silver_for_inspection_export_silver_datasets",
+      "processing_bronze_inspect_silver_values",
+      "processing_bronze_inspect_silver_values_inspect_silver_values",
+      "processing_silver_build_silver_mmda",
+      "processing_silver_build_silver_mmda_append",
+      "processing_silver_build_silver_mmda_build_mmda_silver",
+      "processing_silver_build_silver_mmda_build_table_1",
+      "processing_silver_build_silver_mmda_build_table_2",
+      "processing_silver_build_silver_mmda_build_table_4",
+      "processing_silver_build_silver_mmda_build_vehicle_tables",
+      "processing_silver_build_silver_mmda_check_growth_math",
+      "processing_silver_build_silver_mmda_clean_label",
+      "processing_silver_build_silver_mmda_rationale_191",
+      "processing_silver_build_silver_mmda_rationale_2",
+      "processing_silver_build_silver_mmda_rationale_28",
+      "processing_silver_build_silver_mmda_rationale_36",
+      "processing_silver_build_silver_mmda_rationale_71",
+      "processing_silver_build_silver_mmda_table_record",
+      "processing_silver_build_silver_osm",
+      "processing_silver_build_silver_osm_build_osm_silver",
+      "processing_silver_build_silver_osm_latest_osm_run",
+      "processing_silver_build_silver_osm_rationale_2",
+      "processing_silver_build_silver_osm_rationale_29",
+      "processing_silver_build_silver_osm_rationale_45",
+      "processing_silver_build_silver_osm_rationale_75",
+      "processing_silver_build_silver_osm_read_stream_rows",
+      "processing_silver_build_silver_osm_wkt",
+      "processing_silver_build_silver_psa",
+      "processing_silver_build_silver_psa_build_psa_silver",
+      "processing_silver_build_silver_psa_psa_metadata_name",
+      "processing_silver_build_silver_psa_rationale_2",
+      "processing_silver_common",
+      "processing_silver_common_bronze_provenance",
+      "processing_silver_common_latest_bronze",
+      "processing_silver_common_now_iso",
+      "processing_silver_common_parse_aadt_value",
+      "processing_silver_common_parse_percentage",
+      "processing_silver_common_rationale_119",
+      "processing_silver_common_rationale_131",
+      "processing_silver_common_rationale_2",
+      "processing_silver_common_rationale_21",
+      "processing_silver_common_rationale_33",
+      "processing_silver_common_rationale_59",
+      "processing_silver_common_rationale_72",
+      "processing_silver_common_rationale_83",
+      "processing_silver_common_read_bronze_rows",
+      "processing_silver_common_read_metadata",
+      "processing_silver_common_sha256_file",
+      "processing_silver_common_write_parquet",
+      "processing_silver_run_silver",
+      "processing_silver_run_silver_frame_summary",
+      "processing_silver_run_silver_rationale_2",
+      "processing_silver_run_silver_run_silver",
+      "processing_silver_run_silver_write_manifest",
+      "re",
+      "shapely",
+      "warehouse_loading_inspect_osm_silver",
+      "warehouse_loading_inspect_osm_silver_inspect_dataset"
+    ],
+    "1": [
+      "argparse",
+      "datetime",
+      "gc",
+      "hashlib",
+      "importlib_metadata",
+      "ingestion_osm_download_philippines_pbf",
+      "ingestion_osm_download_philippines_pbf_build_metadata",
+      "ingestion_osm_download_philippines_pbf_download_pbf",
+      "ingestion_osm_download_philippines_pbf_main",
+      "ingestion_osm_download_philippines_pbf_py_path",
+      "ingestion_osm_download_philippines_pbf_rationale_1",
+      "ingestion_osm_download_philippines_pbf_rationale_74",
+      "ingestion_osm_extract_metro_manila",
+      "ingestion_osm_extract_metro_manila_existing_outputs_valid",
+      "ingestion_osm_extract_metro_manila_extract",
+      "ingestion_osm_extract_metro_manila_geojsonwriter",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_abort",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_close",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_init",
+      "ingestion_osm_extract_metro_manila_geojsonwriter_write",
+      "ingestion_osm_extract_metro_manila_main",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_init",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_node",
+      "ingestion_osm_extract_metro_manila_metromanilaextractor_way",
+      "ingestion_osm_extract_metro_manila_osmium_version",
+      "ingestion_osm_extract_metro_manila_py_counter",
+      "ingestion_osm_extract_metro_manila_py_path",
+      "ingestion_osm_extract_metro_manila_rationale_1",
+      "ingestion_osm_extract_metro_manila_rationale_236",
+      "ingestion_osm_extract_metro_manila_rationale_72",
+      "ingestion_osm_extract_metro_manila_write_summary",
+      "ingestion_osm_osm_common",
+      "ingestion_osm_osm_common_find_latest_pbf",
+      "ingestion_osm_osm_common_in_bbox",
+      "ingestion_osm_osm_common_iso_now",
+      "ingestion_osm_osm_common_local_now",
+      "ingestion_osm_osm_common_py_path",
+      "ingestion_osm_osm_common_rationale_1",
+      "ingestion_osm_osm_common_relative_to_project",
+      "ingestion_osm_osm_common_retrieval_date_for",
+      "ingestion_osm_osm_common_retrieval_dir",
+      "ingestion_osm_osm_common_sha256_file",
+      "ingestion_osm_osm_common_stop_kind",
+      "ingestion_osm_osm_common_timestamp",
+      "ingestion_osm_osm_common_write_json",
+      "ingestion_osm_run_osm_ingestion",
+      "ingestion_osm_run_osm_ingestion_main",
+      "ingestion_osm_run_osm_ingestion_rationale_1",
+      "ingestion_osm_validate_osm_validate_download",
+      "osmium",
+      "sys",
+      "tempfile"
+    ],
+    "2": [
+      "dotenv",
+      "ingestion_psa_test_api_request",
+      "ingestion_psa_test_api_request_test_api_request",
+      "os",
+      "sqlalchemy",
+      "sqlalchemy_engine",
+      "warehouse_ddl_apply_gold_ddl",
+      "warehouse_ddl_apply_gold_ddl_apply_ddl",
+      "warehouse_ddl_apply_gold_ddl_create_database_engine",
+      "warehouse_ddl_apply_gold_ddl_main",
+      "warehouse_ddl_apply_gold_ddl_rationale_1",
+      "warehouse_ddl_apply_gold_ddl_verify_schema",
+      "warehouse_loading_load_mmda_aadt_observations",
+      "warehouse_loading_load_mmda_aadt_observations_clean_value",
+      "warehouse_loading_load_mmda_aadt_observations_create_database_engine",
+      "warehouse_loading_load_mmda_aadt_observations_extract_data",
+      "warehouse_loading_load_mmda_aadt_observations_load_data",
+      "warehouse_loading_load_mmda_aadt_observations_main",
+      "warehouse_loading_load_mmda_aadt_observations_transform_data",
+      "warehouse_loading_load_mmda_aadt_observations_validate_data",
+      "warehouse_loading_load_mmda_aadt_observations_verify_data",
+      "warehouse_loading_load_osm_dimensions",
+      "warehouse_loading_load_osm_dimensions_clean_lanes",
+      "warehouse_loading_load_osm_dimensions_clean_value",
+      "warehouse_loading_load_osm_dimensions_load_roads",
+      "warehouse_loading_load_osm_dimensions_load_transport_stops",
+      "warehouse_loading_load_osm_dimensions_main",
+      "warehouse_loading_load_osm_dimensions_rationale_59",
+      "warehouse_loading_load_osm_dimensions_rationale_68",
+      "warehouse_loading_load_osm_dimensions_validate_dataset",
+      "warehouse_loading_load_osm_dimensions_verify_gold_tables",
+      "warehouse_loading_load_psa_crash_statistics",
+      "warehouse_loading_load_psa_crash_statistics_create_database_engine",
+      "warehouse_loading_load_psa_crash_statistics_extract_data",
+      "warehouse_loading_load_psa_crash_statistics_load_data",
+      "warehouse_loading_load_psa_crash_statistics_main",
+      "warehouse_loading_load_psa_crash_statistics_transform_data",
+      "warehouse_loading_load_psa_crash_statistics_validate_data",
+      "warehouse_loading_load_psa_crash_statistics_verify_data"
+    ],
+    "3": [
+      "csv",
+      "ingestion_mmda_analyze_table_1",
+      "ingestion_mmda_extract_table_3_test",
+      "ingestion_mmda_extract_table_3_test_group_words_by_row",
+      "ingestion_mmda_extract_table_3_test_inspect_table_3_words",
+      "ingestion_mmda_extract_table_3_test_rationale_20",
+      "ingestion_mmda_extract_table_3_test_rationale_56",
+      "ingestion_mmda_inspect_page_2",
+      "ingestion_mmda_inspect_page_2_inspect_page_2",
+      "ingestion_mmda_inspect_pdf",
+      "ingestion_mmda_inspect_pdf_inspect_table_1",
+      "ingestion_mmda_inspect_table_2",
+      "ingestion_mmda_inspect_table_2_inspect_table_2",
+      "ingestion_mmda_inspect_table_3",
+      "ingestion_mmda_inspect_table_3_inspect_table_3",
+      "ingestion_mmda_run_analysis",
+      "ingestion_mmda_save_table_1_bronze",
+      "ingestion_mmda_save_table_1_bronze_save_table_1_bronze",
+      "ingestion_mmda_save_table_2_bronze",
+      "ingestion_mmda_save_table_2_bronze_save_table_2_bronze",
+      "ingestion_mmda_save_table_3_bronze",
+      "ingestion_mmda_save_table_3_bronze_extract_table_3_rows",
+      "ingestion_mmda_save_table_3_bronze_parse_num",
+      "ingestion_mmda_save_table_3_bronze_rationale_33",
+      "ingestion_mmda_save_table_3_bronze_save_table_3_bronze",
+      "ingestion_mmda_save_table_3_bronze_to_number",
+      "ingestion_mmda_save_table_3_bronze_validate_rows",
+      "ingestion_mmda_validate_table_1",
+      "ingestion_mmda_validate_table_1_validate_table_1",
+      "ingestion_mmda_validate_table_2",
+      "ingestion_mmda_validate_table_2_to_number",
+      "ingestion_mmda_validate_table_2_validate_table_2",
+      "pathlib",
+      "pdfplumber"
+    ],
+    "4": [
+      "ingestion_psa_extract_psa",
+      "ingestion_psa_extract_psa_build_payload",
+      "ingestion_psa_extract_psa_request_psa_data",
+      "ingestion_psa_extract_psa_run_ingestion",
+      "ingestion_psa_extract_psa_save_raw_data",
+      "ingestion_psa_inspect_metadata",
+      "ingestion_psa_inspect_metadata_inspect_metadata",
+      "ingestion_psa_inspect_test_response",
+      "ingestion_psa_inspect_test_response_inspect_response",
+      "ingestion_psa_test_csv_response",
+      "ingestion_psa_test_csv_response_test_csv_request",
+      "ingestion_run_ingestion",
+      "ingestion_run_ingestion_build_manifest",
+      "ingestion_run_ingestion_collect_outputs",
+      "ingestion_run_ingestion_describe_output",
+      "ingestion_run_ingestion_main",
+      "ingestion_run_ingestion_print_summary",
+      "ingestion_run_ingestion_py_path",
+      "ingestion_run_ingestion_rationale_1",
+      "ingestion_run_ingestion_rationale_148",
+      "ingestion_run_ingestion_run_script",
+      "json",
+      "processing_silver_validate_silver",
+      "processing_silver_validate_silver_rationale_2",
+      "processing_silver_validate_silver_read",
+      "processing_silver_validate_silver_validate_manifest",
+      "processing_silver_validate_silver_validate_mmda",
+      "processing_silver_validate_silver_validate_osm",
+      "processing_silver_validate_silver_validate_psa",
+      "processing_silver_validate_silver_validate_silver",
+      "requests",
+      "subprocess",
+      "time"
+    ],
+    "5": [
+      "github_workflows_dbt_validation",
+      "github_workflows_dbt_validation_dbt_runs_on",
+      "github_workflows_dbt_validation_dbt_services",
+      "github_workflows_dbt_validation_dbt_steps",
+      "github_workflows_dbt_validation_env_dbt_profiles_dir",
+      "github_workflows_dbt_validation_env_postgres_db",
+      "github_workflows_dbt_validation_env_postgres_password",
+      "github_workflows_dbt_validation_env_postgres_user",
+      "github_workflows_dbt_validation_jobs",
+      "github_workflows_dbt_validation_jobs_dbt",
+      "github_workflows_dbt_validation_name",
+      "github_workflows_dbt_validation_on",
+      "github_workflows_dbt_validation_on_pull_request",
+      "github_workflows_dbt_validation_on_push",
+      "github_workflows_dbt_validation_postgres_env",
+      "github_workflows_dbt_validation_postgres_image",
+      "github_workflows_dbt_validation_postgres_options",
+      "github_workflows_dbt_validation_postgres_ports",
+      "github_workflows_dbt_validation_pull_request_branches",
+      "github_workflows_dbt_validation_push_branches",
+      "github_workflows_dbt_validation_services_postgres",
+      "github_workflows_dbt_validation_steps_env",
+      "github_workflows_dbt_validation_steps_name",
+      "github_workflows_dbt_validation_steps_run",
+      "github_workflows_dbt_validation_steps_uses",
+      "github_workflows_dbt_validation_steps_with",
+      "github_workflows_dbt_validation_steps_working_directory",
+      "github_workflows_dbt_validation_with_python_version"
+    ],
+    "6": [
       "ingestion_mmda_extract_aadt_tables",
       "ingestion_mmda_extract_aadt_tables_collect_candidates",
       "ingestion_mmda_extract_aadt_tables_extract_rows",
@@ -30,109 +289,47 @@
       "ingestion_mmda_save_table_7_bronze_rationale_1",
       "itertools"
     ],
-    "1": [
-      "argparse",
-      "datetime",
-      "hashlib",
-      "ingestion_osm_download_philippines_pbf",
-      "ingestion_osm_download_philippines_pbf_build_metadata",
-      "ingestion_osm_download_philippines_pbf_download_pbf",
-      "ingestion_osm_download_philippines_pbf_main",
-      "ingestion_osm_download_philippines_pbf_py_path",
-      "ingestion_osm_download_philippines_pbf_rationale_1",
-      "ingestion_osm_download_philippines_pbf_rationale_74",
-      "ingestion_osm_extract_metro_manila_main",
-      "ingestion_osm_osm_common",
-      "ingestion_osm_osm_common_find_latest_pbf",
-      "ingestion_osm_osm_common_iso_now",
-      "ingestion_osm_osm_common_local_now",
-      "ingestion_osm_osm_common_py_path",
-      "ingestion_osm_osm_common_rationale_1",
-      "ingestion_osm_osm_common_relative_to_project",
-      "ingestion_osm_osm_common_retrieval_dir",
-      "ingestion_osm_osm_common_sha256_file",
-      "ingestion_osm_osm_common_timestamp",
-      "ingestion_osm_osm_common_write_json",
-      "ingestion_osm_run_osm_ingestion",
-      "ingestion_osm_run_osm_ingestion_main",
-      "ingestion_osm_run_osm_ingestion_rationale_1",
-      "ingestion_osm_validate_osm_validate_download",
-      "sys"
+    "7": [
+      "docker_compose",
+      "docker_compose_environment_postgres_db",
+      "docker_compose_environment_postgres_password",
+      "docker_compose_environment_postgres_user",
+      "docker_compose_healthcheck_interval",
+      "docker_compose_healthcheck_retries",
+      "docker_compose_healthcheck_test",
+      "docker_compose_healthcheck_timeout",
+      "docker_compose_postgres_container_name",
+      "docker_compose_postgres_environment",
+      "docker_compose_postgres_healthcheck",
+      "docker_compose_postgres_image",
+      "docker_compose_postgres_ports",
+      "docker_compose_postgres_restart",
+      "docker_compose_postgres_volumes",
+      "docker_compose_services",
+      "docker_compose_services_postgres",
+      "docker_compose_volumes",
+      "docker_compose_volumes_postgres_data"
     ],
-    "2": [
-      "gc",
-      "importlib_metadata",
-      "ingestion_osm_extract_metro_manila",
-      "ingestion_osm_extract_metro_manila_existing_outputs_valid",
-      "ingestion_osm_extract_metro_manila_extract",
-      "ingestion_osm_extract_metro_manila_geojsonwriter",
-      "ingestion_osm_extract_metro_manila_geojsonwriter_abort",
-      "ingestion_osm_extract_metro_manila_geojsonwriter_close",
-      "ingestion_osm_extract_metro_manila_geojsonwriter_init",
-      "ingestion_osm_extract_metro_manila_geojsonwriter_write",
-      "ingestion_osm_extract_metro_manila_metromanilaextractor",
-      "ingestion_osm_extract_metro_manila_metromanilaextractor_init",
-      "ingestion_osm_extract_metro_manila_metromanilaextractor_node",
-      "ingestion_osm_extract_metro_manila_metromanilaextractor_way",
-      "ingestion_osm_extract_metro_manila_osmium_version",
-      "ingestion_osm_extract_metro_manila_py_counter",
-      "ingestion_osm_extract_metro_manila_py_path",
-      "ingestion_osm_extract_metro_manila_rationale_1",
-      "ingestion_osm_extract_metro_manila_rationale_236",
-      "ingestion_osm_extract_metro_manila_rationale_72",
-      "ingestion_osm_extract_metro_manila_write_summary",
-      "ingestion_osm_osm_common_in_bbox",
-      "ingestion_osm_osm_common_retrieval_date_for",
-      "ingestion_osm_osm_common_stop_kind",
-      "osmium",
-      "tempfile"
+    "8": [
+      "road_safety_analytics_dbt_project",
+      "road_safety_analytics_dbt_project_analysis_paths",
+      "road_safety_analytics_dbt_project_clean_targets",
+      "road_safety_analytics_dbt_project_macro_paths",
+      "road_safety_analytics_dbt_project_marts_materialized",
+      "road_safety_analytics_dbt_project_model_paths",
+      "road_safety_analytics_dbt_project_models",
+      "road_safety_analytics_dbt_project_models_road_safety_analytics",
+      "road_safety_analytics_dbt_project_name",
+      "road_safety_analytics_dbt_project_profile",
+      "road_safety_analytics_dbt_project_road_safety_analytics_marts",
+      "road_safety_analytics_dbt_project_road_safety_analytics_staging",
+      "road_safety_analytics_dbt_project_seed_paths",
+      "road_safety_analytics_dbt_project_snapshot_paths",
+      "road_safety_analytics_dbt_project_staging_materialized",
+      "road_safety_analytics_dbt_project_test_paths",
+      "road_safety_analytics_dbt_project_version"
     ],
-    "3": [
-      "ingestion_mmda_analyze_table_1",
-      "ingestion_mmda_extract_table_3_test",
-      "ingestion_mmda_extract_table_3_test_group_words_by_row",
-      "ingestion_mmda_extract_table_3_test_inspect_table_3_words",
-      "ingestion_mmda_extract_table_3_test_rationale_20",
-      "ingestion_mmda_extract_table_3_test_rationale_56",
-      "ingestion_mmda_inspect_page_2",
-      "ingestion_mmda_inspect_page_2_inspect_page_2",
-      "ingestion_mmda_inspect_pdf",
-      "ingestion_mmda_inspect_pdf_inspect_table_1",
-      "ingestion_mmda_inspect_table_2",
-      "ingestion_mmda_inspect_table_2_inspect_table_2",
-      "ingestion_mmda_inspect_table_3",
-      "ingestion_mmda_inspect_table_3_inspect_table_3",
-      "ingestion_mmda_run_analysis",
-      "ingestion_mmda_validate_table_1",
-      "ingestion_mmda_validate_table_1_validate_table_1",
-      "ingestion_mmda_validate_table_2",
-      "ingestion_mmda_validate_table_2_to_number",
-      "ingestion_mmda_validate_table_2_validate_table_2",
-      "pathlib",
-      "pdfplumber"
-    ],
-    "4": [
-      "csv",
-      "ingestion_mmda_save_table_1_bronze",
-      "ingestion_mmda_save_table_1_bronze_save_table_1_bronze",
-      "ingestion_mmda_save_table_2_bronze",
-      "ingestion_mmda_save_table_2_bronze_save_table_2_bronze",
-      "ingestion_psa_inspect_test_response",
-      "ingestion_psa_inspect_test_response_inspect_response",
-      "ingestion_run_ingestion",
-      "ingestion_run_ingestion_build_manifest",
-      "ingestion_run_ingestion_collect_outputs",
-      "ingestion_run_ingestion_describe_output",
-      "ingestion_run_ingestion_main",
-      "ingestion_run_ingestion_print_summary",
-      "ingestion_run_ingestion_py_path",
-      "ingestion_run_ingestion_rationale_1",
-      "ingestion_run_ingestion_rationale_148",
-      "ingestion_run_ingestion_run_script",
-      "json",
-      "subprocess"
-    ],
-    "5": [
+    "9": [
       "collections",
       "ijson",
       "ingestion_osm_osm_common_bbox_polygon",
@@ -150,7 +347,7 @@
       "ingestion_osm_validate_osm_validate_summary",
       "shapely_geometry"
     ],
-    "6": [
+    "10": [
       "importlib_util",
       "ingestion_mmda_validate_table_3",
       "ingestion_mmda_validate_table_3_to_number",
@@ -168,43 +365,137 @@
       "ingestion_mmda_validate_table_7_to_number",
       "ingestion_mmda_validate_table_7_validate_table_7"
     ],
-    "7": [
-      "ingestion_psa_extract_psa",
-      "ingestion_psa_extract_psa_build_payload",
-      "ingestion_psa_extract_psa_request_psa_data",
-      "ingestion_psa_extract_psa_run_ingestion",
-      "ingestion_psa_extract_psa_save_raw_data",
-      "ingestion_psa_inspect_metadata",
-      "ingestion_psa_inspect_metadata_inspect_metadata",
-      "ingestion_psa_test_api_request",
-      "ingestion_psa_test_api_request_test_api_request",
-      "ingestion_psa_test_csv_response",
-      "ingestion_psa_test_csv_response_test_csv_request",
-      "os",
-      "requests",
-      "time"
+    "11": [
+      "warehouse_ddl_001_create_gold_schema",
+      "warehouse_ddl_001_create_gold_schema_gold_dim_road_segment",
+      "warehouse_ddl_001_create_gold_schema_gold_dim_transport_stop",
+      "warehouse_ddl_001_create_gold_schema_gold_fact_aadt_observations",
+      "warehouse_ddl_001_create_gold_schema_gold_fact_crash_statistics",
+      "warehouse_ddl_001_create_gold_schema_idx_aadt_source_table",
+      "warehouse_ddl_001_create_gold_schema_idx_aadt_thoroughfare",
+      "warehouse_ddl_001_create_gold_schema_idx_aadt_vehicle_type",
+      "warehouse_ddl_001_create_gold_schema_idx_crash_statistics_year",
+      "warehouse_ddl_001_create_gold_schema_idx_road_segment_geom",
+      "warehouse_ddl_001_create_gold_schema_idx_road_segment_highway",
+      "warehouse_ddl_001_create_gold_schema_idx_transport_stop_geom",
+      "warehouse_ddl_001_create_gold_schema_idx_transport_stop_kind"
     ],
-    "8": [
-      "ingestion_mmda_save_table_3_bronze",
-      "ingestion_mmda_save_table_3_bronze_extract_table_3_rows",
-      "ingestion_mmda_save_table_3_bronze_parse_num",
-      "ingestion_mmda_save_table_3_bronze_rationale_33",
-      "ingestion_mmda_save_table_3_bronze_save_table_3_bronze",
-      "ingestion_mmda_save_table_3_bronze_to_number",
-      "ingestion_mmda_save_table_3_bronze_validate_rows",
-      "re"
+    "12": [
+      "road_safety_analytics_models_marts_schema",
+      "road_safety_analytics_models_marts_schema_columns_data_tests",
+      "road_safety_analytics_models_marts_schema_columns_description",
+      "road_safety_analytics_models_marts_schema_columns_name",
+      "road_safety_analytics_models_marts_schema_data_tests_accepted_values",
+      "road_safety_analytics_models_marts_schema_models",
+      "road_safety_analytics_models_marts_schema_models_columns",
+      "road_safety_analytics_models_marts_schema_models_description",
+      "road_safety_analytics_models_marts_schema_models_name",
+      "road_safety_analytics_models_marts_schema_version"
+    ],
+    "13": [
+      "road_safety_analytics_models_sources",
+      "road_safety_analytics_models_sources_sources",
+      "road_safety_analytics_models_sources_sources_description",
+      "road_safety_analytics_models_sources_sources_name",
+      "road_safety_analytics_models_sources_sources_schema",
+      "road_safety_analytics_models_sources_sources_tables",
+      "road_safety_analytics_models_sources_tables_description",
+      "road_safety_analytics_models_sources_tables_name",
+      "road_safety_analytics_models_sources_version"
+    ],
+    "14": [
+      "road_safety_analytics_models_staging_schema",
+      "road_safety_analytics_models_staging_schema_columns_data_tests",
+      "road_safety_analytics_models_staging_schema_columns_name",
+      "road_safety_analytics_models_staging_schema_data_tests_accepted_values",
+      "road_safety_analytics_models_staging_schema_models",
+      "road_safety_analytics_models_staging_schema_models_columns",
+      "road_safety_analytics_models_staging_schema_models_description",
+      "road_safety_analytics_models_staging_schema_models_name",
+      "road_safety_analytics_models_staging_schema_version"
+    ],
+    "15": [
+      "pipeline_run_pipeline",
+      "pipeline_run_pipeline_step"
+    ],
+    "16": [
+      "reporting_dashboard_queries"
+    ],
+    "17": [
+      "road_safety_analytics_models_marts_mart_aadt_traffic_comparison"
+    ],
+    "18": [
+      "road_safety_analytics_models_marts_mart_annual_crash_trends"
+    ],
+    "19": [
+      "road_safety_analytics_models_marts_mart_road_network_summary"
+    ],
+    "20": [
+      "road_safety_analytics_models_marts_mart_transport_stop_summary"
+    ],
+    "21": [
+      "road_safety_analytics_models_staging_stg_mmda_aadt_observations"
+    ],
+    "22": [
+      "road_safety_analytics_models_staging_stg_osm_road_segments"
+    ],
+    "23": [
+      "road_safety_analytics_models_staging_stg_osm_transport_stops"
+    ],
+    "24": [
+      "road_safety_analytics_models_staging_stg_psa_crash_statistics"
+    ],
+    "25": [
+      "road_safety_analytics_tests_singular_aadt_detail_not_double_counted"
+    ],
+    "26": [
+      "road_safety_analytics_tests_singular_aadt_growth_reconciles_with_source"
+    ],
+    "27": [
+      "road_safety_analytics_tests_singular_osm_summaries_reconcile_with_staging"
+    ],
+    "28": [
+      "road_safety_analytics_tests_singular_osm_summary_mart_grains_are_unique"
+    ],
+    "29": [
+      "road_safety_analytics_tests_singular_osm_summary_mart_percentages_in_range"
+    ],
+    "30": [
+      "road_safety_analytics_tests_singular_psa_crash_trends_reconcile_with_source"
     ]
   },
   "cohesion": {
-    "0": 0.11904761904761904,
-    "1": 0.18518518518518517,
-    "2": 0.13538461538461538,
-    "3": 0.1645021645021645,
-    "4": 0.19883040935672514,
-    "5": 0.25,
-    "6": 0.16666666666666666,
-    "7": 0.27472527472527475,
-    "8": 0.4642857142857143
+    "0": 0.08135593220338982,
+    "1": 0.09724238026124818,
+    "2": 0.09851551956815115,
+    "3": 0.11586452762923351,
+    "4": 0.11553030303030302,
+    "5": 0.07142857142857142,
+    "6": 0.11904761904761904,
+    "7": 0.10526315789473684,
+    "8": 0.11764705882352941,
+    "9": 0.25,
+    "10": 0.16666666666666666,
+    "11": 0.2564102564102564,
+    "12": 0.2,
+    "13": 0.2222222222222222,
+    "14": 0.2222222222222222,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0
   },
   "gods": [
     {
@@ -228,70 +519,37 @@
       "degree": 12
     },
     {
-      "id": "ingestion_osm_osm_common_relative_to_project",
-      "label": "relative_to_project()",
+      "id": "processing_silver_build_silver_mmda_build_vehicle_tables",
+      "label": "build_vehicle_tables()",
+      "degree": 11
+    },
+    {
+      "id": "processing_silver_common_read_metadata",
+      "label": "read_metadata()",
+      "degree": 11
+    },
+    {
+      "id": "processing_silver_build_silver_mmda_build_table_1",
+      "label": "build_table_1()",
       "degree": 10
     },
     {
-      "id": "ingestion_mmda_extract_aadt_tables_save_table_bronze",
-      "label": "save_table_bronze()",
-      "degree": 9
+      "id": "processing_silver_build_silver_mmda_build_table_2",
+      "label": "build_table_2()",
+      "degree": 10
     },
     {
-      "id": "ingestion_osm_extract_metro_manila_geojsonwriter",
-      "label": "GeoJSONWriter",
-      "degree": 8
+      "id": "processing_silver_build_silver_mmda_build_table_4",
+      "label": "build_table_4()",
+      "degree": 10
     },
     {
-      "id": "ingestion_osm_osm_common_find_latest_pbf",
-      "label": "find_latest_pbf()",
-      "degree": 8
-    },
-    {
-      "id": "ingestion_osm_extract_metro_manila_existing_outputs_valid",
-      "label": "existing_outputs_valid()",
-      "degree": 7
-    },
-    {
-      "id": "ingestion_mmda_extract_aadt_tables_extract_rows",
-      "label": "extract_rows()",
-      "degree": 7
+      "id": "processing_silver_common_read_bronze_rows",
+      "label": "read_bronze_rows()",
+      "degree": 10
     }
   ],
   "surprises": [
-    {
-      "source": "existing_outputs_valid()",
-      "target": "sha256_file()",
-      "source_files": [
-        "ingestion/osm/extract_metro_manila.py",
-        "ingestion/osm/osm_common.py"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "bridges separate communities"
-    },
-    {
-      "source": "extract()",
-      "target": "iso_now()",
-      "source_files": [
-        "ingestion/osm/extract_metro_manila.py",
-        "ingestion/osm/osm_common.py"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "bridges separate communities"
-    },
-    {
-      "source": "extract()",
-      "target": "relative_to_project()",
-      "source_files": [
-        "ingestion/osm/extract_metro_manila.py",
-        "ingestion/osm/osm_common.py"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "bridges separate communities"
-    },
     {
       "source": "validate()",
       "target": "relative_to_project()",
@@ -304,22 +562,55 @@
       "why": "bridges separate communities"
     },
     {
-      "source": "extract()",
+      "source": "validate()",
       "target": "sha256_file()",
       "source_files": [
-        "ingestion/osm/extract_metro_manila.py",
+        "ingestion/osm/validate_osm.py",
         "ingestion/osm/osm_common.py"
       ],
       "confidence": "EXTRACTED",
       "relation": "calls",
       "why": "bridges separate communities"
+    },
+    {
+      "source": "download_pbf()",
+      "target": "find_latest_pbf()",
+      "source_files": [
+        "ingestion/osm/download_philippines_pbf.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "download_pbf()",
+      "target": "iso_now()",
+      "source_files": [
+        "ingestion/osm/download_philippines_pbf.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "download_pbf()",
+      "target": "relative_to_project()",
+      "source_files": [
+        "ingestion/osm/download_philippines_pbf.py",
+        "ingestion/osm/osm_common.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
     }
   ],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `extract()` connect `osm_common.py` to `pathlib`, `validate_osm.py`, `run_ingestion.py`?",
-      "why": "High betweenness centrality (0.062) - this node is a cross-community bridge."
+      "question": "Why does `extract()` connect `extract_metro_manila.py` to `load_mmda_aadt_observations.py`, `validate_osm.py`?",
+      "why": "High betweenness centrality (0.020) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -329,17 +620,27 @@
     {
       "type": "low_cohesion",
       "question": "Should `extract_aadt_tables.py` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11904761904761904 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.08135593220338982 - nodes in this community are weakly interconnected."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `save_table_bronze()` connect `extract_aadt_tables.py` to `validate_osm.py`?",
-      "why": "High betweenness centrality (0.035) - this node is a cross-community bridge."
+      "question": "Why does `read_metadata()` connect `extract_aadt_tables.py` to `validate_osm.py`?",
+      "why": "High betweenness centrality (0.013) - this node is a cross-community bridge."
     },
     {
       "type": "low_cohesion",
-      "question": "Should `osm_common.py` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.13538461538461538 - nodes in this community are weakly interconnected."
+      "question": "Should `extract_metro_manila.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09724238026124818 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `load_mmda_aadt_observations.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09851551956815115 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `extract_metro_manila.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11586452762923351 - nodes in this community are weakly interconnected."
     }
   ]
 }

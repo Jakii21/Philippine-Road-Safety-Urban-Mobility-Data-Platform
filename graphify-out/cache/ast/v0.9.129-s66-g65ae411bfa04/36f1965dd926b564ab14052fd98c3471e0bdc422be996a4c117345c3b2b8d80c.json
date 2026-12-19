@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_road_safety_analytics_models_staging_stg_osm_road_segments_sql", "label": "stg_osm__road_segments.sql", "file_type": "code", "source_file": "road_safety_analytics/models/staging/stg_osm__road_segments.sql", "source_location": null}], "edges": []}
