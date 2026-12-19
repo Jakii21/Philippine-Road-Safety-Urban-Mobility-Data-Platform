@@ -18,7 +18,7 @@ flowchart LR
     end
 
     subgraph BRONZE[Bronze: immutable source snapshots]
-        B1[PSA metadata +<br/>test response]
+        B1[PSA metadata, test response +<br/>seven-year crash CSV]
         B2[MMDA Table 1<br/>AADT by thoroughfare]
         B3[MMDA Table 2<br/>AADT by vehicle type]
         B5[MMDA Table 3<br/>AADT by vehicle type overall]
@@ -32,24 +32,25 @@ flowchart LR
     subgraph QUALITY[Quality and provenance gates]
         Q1[Schema, metadata,<br/>row-count and CSV checks]
         Q2[MMDA structure,<br/>growth and subtotal checks]
-        Q3[PSA seven-year completeness<br/>Pending: API Error 525]
+        Q3[PSA seven-year completeness<br/>Completed 2026-12-11]
         Q4[OSM checksum, geometry<br/>and feature-count checks]
     end
 
     subgraph SILVER[Silver: standardized analytical inputs]
-        V1[Normalized Parquet datasets<br/>Planned]
+        V1[Normalized Parquet datasets]
     end
 
     subgraph WAREHOUSE[Warehouse and transformation]
-        W1[PostgreSQL + PostGIS<br/>staging<br/>Planned]
+        L1[Python Gold loaders<br/>warehouse/loading]
+        W1[PostgreSQL + PostGIS<br/>gold schema]
         T1[dbt staging models<br/>and tests<br/>Planned]
         T2[dbt analytical models<br/>and lineage<br/>Planned]
     end
 
     subgraph GOLD[Gold: business-facing marts]
-        G1[Crash trend mart<br/>PSA aggregates]
-        G2[AADT comparison mart<br/>MMDA historical volumes]
-        G3[Road network dimension<br/>OSM mapped features]
+        G1[Crash statistics fact<br/>PSA aggregates]
+        G2[AADT observations fact<br/>MMDA historical volumes]
+        G3[Road network dimensions<br/>OSM roads and transport stops]
     end
 
     BI[Power BI Desktop<br/>Planned dashboard]
@@ -68,10 +69,11 @@ flowchart LR
     Q1 --> V1
     Q4 --> V1
 
-    V1 --> W1 --> T1 --> T2
-    T2 --> G1
-    T2 --> G2
-    T2 --> G3
+    V1 --> L1 --> W1
+    W1 --> G1
+    W1 --> G2
+    W1 --> G3
+    W1 -. planned .-> T1 -.-> T2
     G1 --> BI
     G2 --> BI
     G3 --> BI
@@ -87,17 +89,16 @@ flowchart LR
     classDef planned fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
     classDef boundary fill:#f3f4f6,stroke:#6b7280,color:#1f2937,stroke-width:2px
 
-    class S1,S2,S3,I1,I2,I3,B1,B2,B3,B4,B5,B6,B7,B8,B9,Q1,Q2,Q4 complete
-    class Q3 partial
-    class V1,W1,T1,T2,G1,G2,G3,BI,ORCH planned
+    class S1,S2,S3,I1,I2,I3,B1,B2,B3,B4,B5,B6,B7,B8,B9,Q1,Q2,Q3,Q4,V1,L1,W1,G1,G2,G3 complete
+    class T1,T2,BI,ORCH planned
     class SOURCES,INGESTION,BRONZE,QUALITY,SILVER,WAREHOUSE,GOLD boundary
 ```
 
 ## Status legend
 
-- **Green — complete/evidenced:** PSA metadata and test response, MMDA Tables 1–7 Bronze extracts, the OSM Philippines PBF snapshot with the Metro Manila roads/transport-stops extraction, and local validation scripts for every source (with the ingestion runner/manifest at `ingestion/run_ingestion.py`).
-- **Amber — partial/pending:** PSA extraction is configured for 2018–2024, but the multi-year request is pending while the PSA server returns HTTP 525.
-- **Blue — planned:** Silver Parquet processing, PostgreSQL/PostGIS, dbt, Airflow, Gold marts, and Power BI delivery.
+- **Green — complete/evidenced:** PSA metadata, test response and the completed 2018–2024 seven-year extraction (resolved 2026-12-11 after the earlier HTTP 525 issue); MMDA Tables 1–7 Bronze extracts; the OSM Philippines PBF snapshot with the Metro Manila roads/transport-stops extraction; local validation scripts for every source; the Silver Parquet datasets (PSA road crashes, MMDA AADT observations, OSM roads and transport stops); the PostgreSQL/PostGIS `gold` schema with its four loaded tables (`warehouse/ddl/`, `warehouse/loading/`), documented in `docs/WAREHOUSE_LOADING_STATUS.md`.
+- **Amber — partial/pending:** none currently.
+- **Blue — planned:** dbt models and tests, Airflow orchestration, and Power BI delivery.
 
 ## Analytical guardrails
 

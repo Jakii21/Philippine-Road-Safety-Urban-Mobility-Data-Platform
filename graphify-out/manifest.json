@@ -133,10 +133,10 @@
     "ast_empty": true
   },
   "ingestion/mmda/analyze_table_1.py": {
-    "mtime": 1796919802.2755487,
-    "seen": 1796980559.4904857,
-    "ast_hash": "2008ed2c55ad3c23cfdbe7134b28a838",
-    "semantic_hash": "2008ed2c55ad3c23cfdbe7134b28a838"
+    "mtime": 1797655721.7780173,
+    "seen": 1797661463.7397852,
+    "ast_hash": "d05fa7b7164e2f8a4895357a8802239a",
+    "semantic_hash": ""
   },
   "ingestion/mmda/extract_aadt_tables.py": {
     "mtime": 1796969378.426598,
@@ -427,9 +427,9 @@
     "semantic_hash": ""
   },
   ".clinerules/Documentation.md": {
-    "mtime": 1796974418.8054273,
-    "seen": 1796982596.5565562,
-    "ast_hash": "2060f64bb745b126e1db9363f2f5e8b0",
+    "mtime": 1797655704.0385456,
+    "seen": 1797661463.7443216,
+    "ast_hash": "16d7330422d63b5fb3ffd8ce3e73e682",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -439,9 +439,9 @@
     "semantic_hash": ""
   },
   "Final Architecture.md": {
-    "mtime": 1796982490.5930462,
-    "seen": 1796982596.5565608,
-    "ast_hash": "f157641c2765d56f4ea1dc2151617323",
+    "mtime": 1797660827.0056403,
+    "seen": 1797661463.7444642,
+    "ast_hash": "ede116209a5ddabd285987c2e6fe6306",
     "semantic_hash": ""
   },
   "INGESTION_MODULE_DOCUMENTATION.md": {
@@ -457,9 +457,9 @@
     "semantic_hash": ""
   },
   "docs/GRAPHIFIED_ARCHITECTURE.md": {
-    "mtime": 1796982498.707098,
-    "seen": 1796982596.5565672,
-    "ast_hash": "8aee5eb653fced0b948e8537d6f95b61",
+    "mtime": 1797661455.7802572,
+    "seen": 1797661463.74474,
+    "ast_hash": "d9bfec351c90ea0c20b1c01dca0aa019",
     "semantic_hash": ""
   },
   "docs/GRAPHIFY_CODE_ONLY_RUN.md": {
@@ -481,9 +481,9 @@
     "semantic_hash": ""
   },
   "docs/PSA_INGESTION_STATUS.md": {
-    "mtime": 1796911312.1334703,
-    "seen": 1796982596.5565765,
-    "ast_hash": "f4bdc9694fb52bd8f8ba3c61e2c33621",
+    "mtime": 1796983046.332345,
+    "seen": 1797661463.7451565,
+    "ast_hash": "b00aefef7acddc6b1bbfe1c165751752",
     "semantic_hash": ""
   },
   "ingestion/mmda/table_3_extract_output.txt": {
@@ -499,9 +499,9 @@
     "semantic_hash": ""
   },
   "requirements.txt": {
-    "mtime": 1796980094.1493926,
-    "seen": 1796982596.556583,
-    "ast_hash": "3730d601ca4de8e620728cefaf802f3c",
+    "mtime": 1797660826.9521697,
+    "seen": 1797661463.7454197,
+    "ast_hash": "df6ef4365c1d39cfe2c1782e3509dc50",
     "semantic_hash": ""
   },
   "MMDA AADT Report.pdf": {
@@ -526,6 +526,120 @@
     "mtime": 1796919878.954563,
     "seen": 1796982596.5565913,
     "ast_hash": "371e91f1b83ff62a1d5e4013c5359e93",
+    "semantic_hash": ""
+  },
+  "data/bronze/psa/psa_metadata_20261211_175538.json": {
+    "mtime": 1796982938.3900144,
+    "seen": 1797661463.7395647,
+    "ast_hash": "9155f39e6e8e2650b56ed1da705d9696",
+    "semantic_hash": ""
+  },
+  "data/silver/silver_manifest.json": {
+    "mtime": 1796986668.8922677,
+    "seen": 1797661463.7397785,
+    "ast_hash": "eef9b73e4f656f51cdaa390456df8e88",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1797062432.022531,
+    "seen": 1797661463.7397828,
+    "ast_hash": "77b1d256cca971701b5896da49785efe",
+    "semantic_hash": ""
+  },
+  "processing/bronze/export_silver_for_inspection.py": {
+    "mtime": 1797053212.6013455,
+    "seen": 1797661463.7441542,
+    "ast_hash": "ca19b446cc0b5466e34f02ceff85fa42",
+    "semantic_hash": ""
+  },
+  "processing/bronze/inspect_silver_values.py": {
+    "mtime": 1797052998.794128,
+    "seen": 1797661463.7441568,
+    "ast_hash": "bd9189ae6c67c8c404f24852a6781ffb",
+    "semantic_hash": ""
+  },
+  "processing/silver/build_silver_mmda.py": {
+    "mtime": 1796986536.5216668,
+    "seen": 1797661463.744159,
+    "ast_hash": "a26f8be8e47c11374df9ae3dbf6487ca",
+    "semantic_hash": ""
+  },
+  "processing/silver/build_silver_osm.py": {
+    "mtime": 1796986655.5258327,
+    "seen": 1797661463.7441604,
+    "ast_hash": "c95669ca11a26bb70e6e5473c5fe19e5",
+    "semantic_hash": ""
+  },
+  "processing/silver/build_silver_psa.py": {
+    "mtime": 1796986621.1058474,
+    "seen": 1797661463.7441623,
+    "ast_hash": "d87b91f31d3ac8373577b9bbf67eba83",
+    "semantic_hash": ""
+  },
+  "processing/silver/common.py": {
+    "mtime": 1796989410.61438,
+    "seen": 1797661463.7441638,
+    "ast_hash": "8f163041fde20fc9590aa3306c6b8a67",
+    "semantic_hash": ""
+  },
+  "processing/silver/run_silver.py": {
+    "mtime": 1796986636.1478562,
+    "seen": 1797661463.7441654,
+    "ast_hash": "93d9455a9f5bed5111176837da02f0bc",
+    "semantic_hash": ""
+  },
+  "processing/silver/validate_silver.py": {
+    "mtime": 1796986554.660467,
+    "seen": 1797661463.7441669,
+    "ast_hash": "1840cb2c211d6be5ffc5193e9f91ac67",
+    "semantic_hash": ""
+  },
+  "warehouse/ddl/apply_gold_ddl.py": {
+    "mtime": 1797661008.899007,
+    "seen": 1797661463.7441683,
+    "ast_hash": "53626234164289e5675d9784a2293c9b",
+    "semantic_hash": ""
+  },
+  "warehouse/loading/inspect_osm_silver.py": {
+    "mtime": 1797503892.7426238,
+    "seen": 1797661463.7441702,
+    "ast_hash": "d7b2a56c083a65696683a46446c4569d",
+    "semantic_hash": ""
+  },
+  "warehouse/loading/load_mmda_aadt_observations.py": {
+    "mtime": 1797655672.5836902,
+    "seen": 1797661463.7441719,
+    "ast_hash": "4510af28ab4877c58f5a225e6e604787",
+    "semantic_hash": ""
+  },
+  "warehouse/loading/load_osm_dimensions.py": {
+    "mtime": 1797660790.5246956,
+    "seen": 1797661463.744173,
+    "ast_hash": "653e59edd428c4fd0a2c7145b1b7cb98",
+    "semantic_hash": ""
+  },
+  "warehouse/loading/load_psa_crash_statistics.py": {
+    "mtime": 1797502768.9608328,
+    "seen": 1797661463.7441745,
+    "ast_hash": "87128581b69c261b00011d60987ce191",
+    "semantic_hash": ""
+  },
+  "docs/PSA_INGESTION_COMPLETION_20261211.md": {
+    "mtime": 1796983075.7839036,
+    "seen": 1797661463.7451544,
+    "ast_hash": "37b1706520c423ce8988b435f52cb4e4",
+    "semantic_hash": ""
+  },
+  "docs/SILVER_PROCESSING_STATUS.md": {
+    "mtime": 1796986701.0072849,
+    "seen": 1797661463.7451582,
+    "ast_hash": "7d174e48960a273afe6ee34054daaaa2",
+    "semantic_hash": ""
+  },
+  "docs/WAREHOUSE_LOADING_STATUS.md": {
+    "mtime": 1797661455.7802572,
+    "seen": 1797661463.74516,
+    "ast_hash": "6ce979e4f7e8a07b2f7d8cb42bf64817",
     "semantic_hash": ""
   }
 }

@@ -8,4 +8,5 @@ with pdfplumber.open(PDF_PATH) as pdf:
     print('Total rows:', len(table))
     print()
     for i, row in enumerate(table):
-        print(f'Row {i}: length={len(row)}, values={row}')
+        print(f'Row {i}: length={len(row)}, values={row}')   
+        

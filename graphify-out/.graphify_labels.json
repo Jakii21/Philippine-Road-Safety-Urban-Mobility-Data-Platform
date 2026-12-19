@@ -1,1 +1,7 @@
-{"0": "extract_aadt_tables.py", "1": "pathlib", "2": "osm_common.py", "3": "extract_metro_manila.py", "4": "validate_osm.py", "5": "json", "6": "importlib_util", "7": "run_ingestion.py", "8": "save_table_3_bronze.py"}
+{
+  "0": "extract_aadt_tables.py",
+  "3": "extract_metro_manila.py",
+  "4": "validate_osm.py",
+  "5": "json",
+  "6": "importlib_util"
+}

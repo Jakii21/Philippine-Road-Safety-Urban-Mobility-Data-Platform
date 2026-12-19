@@ -1,0 +1,95 @@
+{
+    "data_layer": "Silver",
+    "built_at": "2026-12-11T18:57:48.889315+08:00",
+    "source_policy": "Built exclusively from Bronze snapshots under data/bronze/. No PSA API requests, PBF downloads, or PDF re-extractions were performed.",
+    "datasets": {
+        "psa_road_crashes": {
+            "output": "data/silver/psa/psa_road_crashes.parquet",
+            "rows": 7,
+            "columns": {
+                "year": "int64",
+                "characteristic_code": "str",
+                "characteristic_label": "str",
+                "crash_count": "int64",
+                "source_file": "str",
+                "source_dataset": "str",
+                "api_url": "str",
+                "extracted_at": "str"
+            },
+            "bytes": 6133,
+            "sha256": "23cf539346be4bd3cc2ce19a8ab0f435c1e4998953597b2de9e1fb4fddad4f95",
+            "bronze_input": {
+                "file": "psa_road_crashes_20261211_175538.csv",
+                "path": "data/bronze/psa/psa_road_crashes_20261211_175538.csv",
+                "sha256": "c8b95b6433ed773ecb9ead5f975ed2b49bb6268da60bedd2f7564aac19b48714"
+            }
+        },
+        "mmda_aadt_observations": {
+            "output": "data/silver/mmda/mmda_aadt_observations.parquet",
+            "rows": 79,
+            "columns": {
+                "source_table": "int64",
+                "table_description": "str",
+                "source_row": "str",
+                "record_type": "str",
+                "section": "object",
+                "category": "object",
+                "is_total": "bool",
+                "road_class": "object",
+                "thoroughfare": "object",
+                "vehicle_type": "object",
+                "vehicle_purpose": "object",
+                "baseline_year": "int64",
+                "aadt_baseline": "int64",
+                "aadt_2023": "int64",
+                "growth_volume": "int64",
+                "growth_percentage": "float64",
+                "source_file": "str",
+                "extracted_at": "str"
+            },
+            "bytes": 14597,
+            "sha256": "1848938cb1df1fd1c8b48ffdd889d22ead33044b22634143e3368c684c2c0d9e"
+        },
+        "osm_roads": {
+            "output": "data/silver/openstreetmap/roads.parquet",
+            "rows": 218966,
+            "columns": {
+                "osm_id": "int64",
+                "highway": "str",
+                "name": "str",
+                "ref": "str",
+                "lanes": "float64",
+                "oneway": "str",
+                "surface": "str",
+                "maxspeed": "str",
+                "geometry_wkt": "str"
+            },
+            "bytes": 15118245,
+            "sha256": "b6b6840c733464848034393fb0f0007eacb7c9e227a3d8a38ce032c7c894ee5d",
+            "bronze_input": {
+                "file": "roads.geojson",
+                "bytes": 71863279,
+                "sha256": "477adddbf2957911afea9527eda120f8479f784415269c7e0aa78ecb782b926b"
+            }
+        },
+        "osm_transport_stops": {
+            "output": "data/silver/openstreetmap/transport_stops.parquet",
+            "rows": 5139,
+            "columns": {
+                "osm_id": "int64",
+                "stop_kind": "str",
+                "public_transport": "str",
+                "name": "str",
+                "geometry_wkt": "str"
+            },
+            "bytes": 163241,
+            "sha256": "0bb2e0db306d76c421da9811cfedf5bda65d72f4ce3d663f3e81e99c6d344de5",
+            "bronze_input": {
+                "file": "transport_stops.geojson",
+                "bytes": 1847878,
+                "sha256": "130e08422823d620829e3a0d8725ee18e33092fc2ff63d55cb59b4c58049307b"
+            }
+        },
+        "osm_run": "retrieved_at=2026-12-11"
+    }
+}

@@ -1,0 +1,80 @@
+source_table,table_description,source_row,record_type,section,category,is_total,road_class,thoroughfare,vehicle_type,vehicle_purpose,baseline_year,aadt_baseline,aadt_2023,growth_volume,growth_percentage,source_file,extracted_at
+1,AADT by Major Thoroughfare,Recto,detail,,,False,C:1,Recto,,,2013,63533,87391,23858,37.6,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Mendoza,detail,,,False,C:2,Mendoza,,,2013,82523,145235,62712,76.0,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Pres. Quirino Ave.,detail,,,False,,Pres. Quirino Ave.,,,2013,129893,177881,47988,36.9,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Araneta Ave.,detail,,,False,C:3,Araneta Ave.,,,2013,105694,132222,26528,25.1,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,EDSA,detail,,,False,C:4,EDSA,,,2013,342612,407342,64730,18.9,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Katipunan/C.P. Garcia/T.Sora,detail,,,False,C:5,Katipunan/C.P. Garcia/T.Sora,,,2013,175929,238695,62766,35.7,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Roxas Blvd.,detail,,,False,R:1,Roxas Blvd.,,,2013,141963,190184,48221,34.0,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Taft Avenue,detail,,,False,R:2,Taft Avenue,,,2013,77903,134321,56418,72.4,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,South Super Highway,detail,,,False,R:3,South Super Highway,,,2013,131975,176904,44929,34.0,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Shaw Blvd.,detail,,,False,R:4,Shaw Blvd.,,,2013,88430,127095,38665,43.7,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Ortigas Ave.,detail,,,False,R:5,Ortigas Ave.,,,2013,106183,146597,40414,38.1,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Magsaysay Blvd.,detail,,,False,R:6,Magsaysay Blvd.,,,2013,92617,137916,45299,48.9,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Aurora Blvd.,detail,,,False,,Aurora Blvd.,,,2013,122022,121928,-94,-0.1,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Quezon Ave.,detail,,,False,R:7,Quezon Ave.,,,2013,183609,312486,128877,70.2,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Commonwealth Ave.,detail,,,False,,Commonwealth Ave.,,,2013,237577,407988,170411,71.7,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,A. Bonifacio,detail,,,False,R:8,A. Bonifacio,,,2013,80570,105934,25364,31.5,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Rizal Ave.,detail,,,False,R:9,Rizal Ave.,,,2013,71669,114674,43005,60.0,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Del Pan,detail,,,False,R:10,Del Pan,,,2013,53539,104615,51076,95.4,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,Marcos Highway,detail,,,False,Other,Marcos Highway,,,2013,173218,243636,70418,40.7,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,McArthur Highway,detail,,,False,,McArthur Highway,,,2013,73619,121189,47570,64.6,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+1,AADT by Major Thoroughfare,GRAND TOTAL,grand_total,,,True,GRAND TOTAL,,,,2013,2535078,3634233,1099155,43.4,table_1_aadt_20261211_174857.csv,2026-12-11T17:48:57.226661
+2,AADT by Road Type and Vehicle Type,Circumferential Roads total,section_total,Circumferential Roads,,True,,,,,2013,900184,1188766,288582,32.1,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Car,detail,Circumferential Roads,,False,,,Car,,2013,659863,604592,-55271,-8.4,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,PUJ,detail,Circumferential Roads,,False,,,PUJ,,2013,32225,10409,-21816,-67.7,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,PUB,detail,Circumferential Roads,,False,,,PUB,,2013,16629,5695,-10934,-65.8,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Truck,detail,Circumferential Roads,,False,,,Truck,,2013,30691,30494,-197,-0.6,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Trailer,detail,Circumferential Roads,,False,,,Trailer,,2013,5187,3821,-1366,-26.3,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Motorcycles,detail,Circumferential Roads,,False,,,Motorcycles,,2013,139408,517524,378116,271.2,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Tricycles,detail,Circumferential Roads,,False,,,Tricycles,,2013,16181,16231,50,0.3,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Radial Roads total,section_total,Radial Roads,,True,,,,,2013,1388057,2080642,692585,49.9,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Car,detail,Radial Roads,,False,,,Car,,2013,927980,944857,16877,1.8,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,PUJ,detail,Radial Roads,,False,,,PUJ,,2013,130972,67604,-63368,-48.4,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,PUB,detail,Radial Roads,,False,,,PUB,,2013,17534,14540,-2994,-17.1,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Truck,detail,Radial Roads,,False,,,Truck,,2013,48274,47787,-487,-1.0,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Trailer,detail,Radial Roads,,False,,,Trailer,,2013,13938,16108,2170,15.6,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Motorcycles,detail,Radial Roads,,False,,,Motorcycles,,2013,242736,973249,730513,300.9,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Tricycles,detail,Radial Roads,,False,,,Tricycles,,2013,6623,16497,9874,149.1,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,Other,detail,,,False,,,Other,,2013,246837,364825,117988,47.8,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+2,AADT by Road Type and Vehicle Type,GRAND TOTAL,grand_total,,,True,,,,,2013,2535078,3634233,1099155,43.4,table_2_aadt_20261211_174859.csv,2026-12-11T17:48:59.623970
+3,AADT by Vehicle Type (Overall),Car,detail,,,False,,Overall Metro Manila,Car,,2013,1739180,1700890,-38290,-2.2,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),PUJ,detail,,,False,,Overall Metro Manila,PUJ,,2013,193221,95659,-97562,-50.5,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),PUB,detail,,,False,,Overall Metro Manila,PUB,,2013,36551,21107,-15444,-42.3,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),Truck,detail,,,False,,Overall Metro Manila,Truck,,2013,89740,87769,-1971,-2.2,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),Trailer,detail,,,False,,Overall Metro Manila,Trailer,,2013,19905,20765,860,4.3,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),Motorcycles,detail,,,False,,Overall Metro Manila,Motorcycles,,2013,433340,1674646,1241306,286.5,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),Tricycles,detail,,,False,,Overall Metro Manila,Tricycles,,2013,23141,33397,10256,44.3,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+3,AADT by Vehicle Type (Overall),Total,grand_total,,,True,,Overall Metro Manila,,,2013,2535078,3634233,1099155,43.4,table_3_aadt_20261211_174905.csv,2026-12-11T17:49:05.102790
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Car,detail,,,False,,Commonwealth Avenue,Car,,2013,167583,190881,23298,13.9,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",PUJ,detail,,,False,,Commonwealth Avenue,PUJ,,2013,19076,14556,-4520,-23.7,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",PUB,detail,,,False,,Commonwealth Avenue,PUB,,2013,7525,4088,-3437,-45.7,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Truck,detail,,,False,,Commonwealth Avenue,Truck,,2013,6084,6907,823,13.5,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Trailer,detail,,,False,,Commonwealth Avenue,Trailer,,2013,306,391,85,27.8,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Motorcycles,detail,,,False,,Commonwealth Avenue,Motorcycles,,2013,36745,189594,152849,416.0,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Tricycles,detail,,,False,,Commonwealth Avenue,Tricycles,,2013,258,1571,1313,508.9,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+5,"AADT in Commonwealth Avenue by Vehicle Type, 2013 and 2023",Total,grand_total,,,True,,Commonwealth Avenue,,,2013,237577,407988,170411,71.7,table_5_aadt_20261211_174922.csv,2026-12-11T17:49:22.459266
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Car,detail,,,False,,EDSA,Car,,2013,272965,234439,-38526,-14.1,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",PUJ,detail,,,False,,EDSA,PUJ,,2013,3032,1740,-1292,-42.6,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",PUB,detail,,,False,,EDSA,PUB,,2013,14919,3824,-11095,-74.4,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Truck,detail,,,False,,EDSA,Truck,,2013,4491,2533,-1958,-43.6,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Trailer,detail,,,False,,EDSA,Trailer,,2013,4,110,106,2650.0,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Motorcycles,detail,,,False,,EDSA,Motorcycles,,2013,47192,164673,117481,248.9,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Tricycles,detail,,,False,,EDSA,Tricycles,,2013,9,23,14,155.6,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+6,"AADT in EDSA by Vehicle Type, 2013 and 2023",Total,grand_total,,,True,,EDSA,,,2013,342612,407342,64730,18.9,table_6_aadt_20261211_174930.csv,2026-12-11T17:49:30.139853
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Car,detail,,,False,,Quezon Avenue,Car,,2013,131076,157701,26625,20.3,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",PUJ,detail,,,False,,Quezon Avenue,PUJ,,2013,15404,3697,-11707,-76.0,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",PUB,detail,,,False,,Quezon Avenue,PUB,,2013,1789,1305,-484,-27.1,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Truck,detail,,,False,,Quezon Avenue,Truck,,2013,5326,5101,-225,-4.2,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Trailer,detail,,,False,,Quezon Avenue,Trailer,,2013,316,215,-101,-32.0,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Motorcycles,detail,,,False,,Quezon Avenue,Motorcycles,,2013,29298,144297,114999,392.5,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Tricycles,detail,,,False,,Quezon Avenue,Tricycles,,2013,400,170,-230,-57.5,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+7,"AADT in Quezon Avenue by Vehicle Type, 2013 and 2023",Total,grand_total,,,True,,Quezon Avenue,,,2013,183609,312486,128877,70.2,table_7_aadt_20261211_174938.csv,2026-12-11T17:49:38.375182
+4,"AADT by Vehicle Purpose, 2017 and 2023",Total,grand_total,,,True,,,,,2017,2699051,3634233,935182,34.6,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",Private,subtotal,,Private,True,,,,Private,2017,2280124,3349502,1069378,46.9,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",Public,subtotal,,Public,True,,,,Public,2017,418927,284731,-134196,-32.0,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",PUJ,detail,,Public,False,,,,PUJ,2017,135303,95659,-39644,-29.3,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",UV,detail,,Public,False,,,,UV,2017,90980,28345,-62635,-68.8,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",Taxi,detail,,Public,False,,,,Taxi,2017,142625,106223,-36402,-25.5,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",PUB,detail,,Public,False,,,,PUB,2017,32647,21107,-11540,-35.3,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
+4,"AADT by Vehicle Purpose, 2017 and 2023",Tricycles,detail,,Public,False,,,,Tricycles,2017,17372,33397,16025,92.2,table_4_aadt_20261211_174913.csv,2026-12-11T17:49:13.323393
