@@ -1,0 +1,78 @@
+name: dbt validation
+
+# Validates the dbt project on every push/PR. dbt compile checks all
+# models and tests against the database catalog; the PostgreSQL service
+# provides the schemas, and the Gold DDL is applied so the source
+# definitions resolve.
+#
+# Full data tests (against the 218k-row OSM load) are run locally via
+# `pipeline/run_pipeline.ps1`; CI is the fast, deterministic gate.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: kartoza/postgis:16-3.4
+        env:
+          POSTGRES_USER: dbt
+          POSTGRES_PASSWORD: dbt
+          POSTGRES_DB: road_safety_dw
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U dbt"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dbt
+        run: pip install 'dbt-core[postgres]'
+      - name: Create schemas and apply Gold DDL
+        working-directory: road_safety_analytics
+        run: |
+          export PGPASSWORD=dbt
+          psql -h localhost -U dbt -d road_safety_dw \
+            -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+          psql -h localhost -U dbt -d road_safety_dw \
+            -c "CREATE SCHEMA IF NOT EXISTS gold; CREATE SCHEMA IF NOT EXISTS analytics;"
+          psql -h localhost -U dbt -d road_safety_dw \
+            -v ON_ERROR_STOP=0 < ../warehouse/ddl/001_create_gold_schema.sql
+      - name: Write dbt profiles.yml
+        working-directory: road_safety_analytics
+        run: |
+          mkdir -p $HOME/.dbt
+          cat > $HOME/.dbt/profiles.yml <<'EOF'
+          road_safety_analytics:
+            target: ci
+            outputs:
+              ci:
+                type: postgres
+                host: localhost
+                user: dbt
+                password: dbt
+                port: 5432
+                dbname: road_safety_dw
+                schema: analytics
+                threads: 2
+          EOF
+      - name: dbt deps
+        working-directory: road_safety_analytics
+        run: dbt deps
+      - name: dbt build
+        working-directory: road_safety_analytics
+        env:
+          DBT_PROFILES_DIR: $HOME/.dbt
+        run: dbt build
+        # Empty Gold tables: marts build as empty, structural tests
+        # still run. Failures here indicate schema or model breakage.

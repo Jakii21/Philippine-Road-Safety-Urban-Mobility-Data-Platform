@@ -1,0 +1,32 @@
+
+version: 2
+
+sources:
+  - name: gold
+    description: >
+      Validated Gold-layer datasets stored in the
+      PostgreSQL road_safety_dw database.
+
+    schema: gold
+
+    tables:
+
+      - name: fact_crash_statistics
+        description: >
+          Annual road crash statistics from PSA OpenSTAT,
+          covering Metro Manila from 2018 to 2024.
+
+      - name: fact_aadt_observations
+        description: >
+          Annual Average Daily Traffic observations
+          extracted from the MMDA traffic report.
+
+      - name: dim_road_segment
+        description: >
+          OpenStreetMap road segment features with
+          PostGIS geographic geometries.
+
+      - name: dim_transport_stop
+        description: >
+          OpenStreetMap public transport stop features
+          with PostGIS geographic geometries.

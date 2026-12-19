@@ -1,0 +1,80 @@
+
+version: 2
+
+models:
+  - name: stg_psa__crash_statistics
+    description: "Staging model for PSA annual road crash statistics."
+    columns:
+      - name: crash_statistic_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: year
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [2018, 2019, 2020, 2021, 2022, 2023, 2024]
+
+      - name: characteristic_code
+        data_tests:
+          - not_null
+
+      - name: crash_count
+        data_tests:
+          - not_null
+
+  - name: stg_mmda__aadt_observations
+    description: "Staging model for MMDA Annual Average Daily Traffic observations."
+    columns:
+      - name: aadt_observation_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: source_table
+        data_tests:
+          - not_null
+
+      - name: baseline_year
+        data_tests:
+          - not_null
+
+      - name: comparison_year
+        data_tests:
+          - not_null
+
+  - name: stg_osm__road_segments
+    description: "Staging model for OpenStreetMap road segments."
+    columns:
+      - name: road_segment_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: osm_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: geom
+        data_tests:
+          - not_null
+
+  - name: stg_osm__transport_stops
+    description: "Staging model for OpenStreetMap public transport stops."
+    columns:
+      - name: transport_stop_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: osm_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: geom
+        data_tests:
+          - not_null

@@ -1,0 +1,221 @@
+version: 2
+
+models:
+  - name: mart_aadt_traffic_comparison
+    description: >
+      MMDA AADT traffic comparison mart. One row per MMDA source-table
+      record (source_table + source_row), matching the 79 rows in
+      gold.fact_aadt_observations. Detail rows are safe to sum within
+      their section and vehicle dimension; section_total, subtotal and
+      grand_total rows must never be combined with the detail rows that
+      roll up into them. Citywide totals use each table's grand_total
+      row only. Negative growth values are legitimate traffic declines
+      and are preserved.
+
+    columns:
+      - name: aadt_observation_id
+        description: "Surrogate key from the Gold layer."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: source_table
+        description: "MMDA source table number (1-7) this record came from."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7]
+
+      - name: source_row
+        description: "Row position within the MMDA source table."
+        data_tests:
+          - not_null
+
+      - name: record_type
+        description: >
+          Record classification: detail, section_total, subtotal or
+          grand_total.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [detail, section_total, subtotal, grand_total]
+
+      - name: record_level
+        description: >
+          'detail' rows are additive-safe; 'aggregate' rows are not
+          additive with the detail rows that roll up into them.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [detail, aggregate]
+
+      - name: additive_safe
+        description: "True for detail rows; safe to sum within their dimension."
+        data_tests:
+          - not_null
+
+      - name: is_citywide_total
+        description: "True only for each MMDA table's grand_total row."
+        data_tests:
+          - not_null
+
+      - name: baseline_year
+        description: >
+          Baseline year of the comparison: 2013 for six tables,
+          2017 for source Table 4.
+        data_tests:
+          - not_null
+
+      - name: comparison_year
+        description: "Comparison year of the AADT comparison (2023)."
+        data_tests:
+          - not_null
+
+      - name: aadt_baseline
+        description: "AADT (vehicles/day) in the baseline year."
+        data_tests:
+          - not_null
+
+      - name: aadt_comparison
+        description: "AADT (vehicles/day) in the comparison year."
+        data_tests:
+          - not_null
+
+      - name: growth_volume
+        description: >
+          Source-published change in AADT between baseline and
+          comparison year. Negative values are legitimate declines.
+        data_tests:
+          - not_null
+
+      - name: growth_percentage
+        description: >
+          Source-published percentage growth; negatives are
+          legitimate declines.
+
+      - name: recomputed_growth_volume
+        description: >
+          aadt_comparison - aadt_baseline, recomputed for
+          reconciliation against the source-published value.
+        data_tests:
+          - not_null
+
+      - name: recomputed_growth_percentage
+        description: >
+          Recomputed percentage growth at the source's one-decimal
+          precision; NULL when the baseline is zero (undefined rate
+          of change).
+
+      - name: source_file
+        description: "Source file the record was extracted from."
+        data_tests:
+          - not_null
+
+  - name: mart_road_network_summary
+    description: >
+      OSM road network summary mart. One row per (highway class,
+      oneway state). Segment counts, attribute coverage and lane
+      statistics for the ~219k OSM road segments loaded from Open
+      StreetMap for Metro Manila. Missing attributes are surfaced as
+      explicit counts, never discarded.
+
+    columns:
+      - name: highway
+        description: "OSM highway class (e.g. residential, primary, footway)."
+        data_tests:
+          - not_null
+
+      - name: oneway_class
+        description: >
+          OSM oneway tag value ('yes' or 'no'), or 'not_set' when the
+          tag is absent. Quoted on purpose: bare yes/no are YAML 1.1
+          booleans.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["yes", "no", "not_set"]
+
+      - name: segment_count
+        description: "Number of road segments in the group."
+        data_tests:
+          - not_null
+
+      - name: named_segment_count
+        description: "Segments with a non-empty name tag."
+        data_tests:
+          - not_null
+
+      - name: missing_surface_count
+        description: "Segments missing the surface attribute (kept, not discarded)."
+        data_tests:
+          - not_null
+
+      - name: missing_lanes_count
+        description: "Segments missing the lanes attribute (kept, not discarded)."
+        data_tests:
+          - not_null
+
+      - name: min_lanes
+        description: >
+          Minimum lanes value in the group, over segments that carry
+          the attribute.
+
+      - name: max_lanes
+        description: >
+          Maximum lanes value in the group, over segments that carry
+          the attribute.
+
+      - name: avg_lanes
+        description: "Average lanes over segments that carry the attribute."
+
+      - name: surface_coverage_pct
+        description: "Share of group segments with a surface tag (0-100)."
+
+      - name: lanes_coverage_pct
+        description: "Share of group segments with a lanes tag (0-100)."
+
+      - name: share_of_network_pct
+        description: "Share of all road segments in this group (0-100)."
+
+  - name: mart_transport_stop_summary
+    description: >
+      OSM transport-stop summary mart. One row per (stop_kind,
+      public_transport class). Summaries of the 5,139 OSM public
+      transport stops in Metro Manila. Stops without a
+      public_transport tag are classified as 'not_set', never
+      discarded.
+
+    columns:
+      - name: stop_kind
+        description: >
+          Descriptive tag describing how the stop was mapped,
+          e.g. 'highway=bus_stop' or 'amenity=bus_station'.
+
+      - name: public_transport_class
+        description: >
+          OSM public_transport tag value (multi-value tags preserved
+          verbatim), or 'not_set' when NULL or empty.
+        data_tests:
+          - not_null
+
+      - name: stop_count
+        description: "Number of transport stops in the group."
+        data_tests:
+          - not_null
+
+      - name: named_stop_count
+        description: "Stops with a non-empty name tag."
+        data_tests:
+          - not_null
+
+      - name: missing_public_transport_count
+        description: "Stops in the group lacking a public_transport tag."
+        data_tests:
+          - not_null
+
+      - name: share_of_stops_pct
+        description: "Share of all transport stops in this group (0-100)."
