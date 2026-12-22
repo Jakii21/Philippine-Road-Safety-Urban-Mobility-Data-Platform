@@ -1,0 +1,4 @@
+# Phase F reporting dashboard (installed into the project venv).
+flask>=3.0
+psycopg[binary]>=3.2
+python-dotenv>=1.0

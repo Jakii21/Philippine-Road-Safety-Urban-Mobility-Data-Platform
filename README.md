@@ -58,8 +58,11 @@ with data-quality tests proving the numbers reconcile end to end.
    │        reconciliation tests                      │
    └─────────────────────┬───────────────────────────┘
                          ▼
-              BI / dashboard (point the
-              connector at analytics.*)
+              reporting/dashboard_queries.sql
+                         │
+                         ▼
+        Flask + Chart.js web dashboard
+       (http://127.0.0.1:5000, local only)
 ```
 
 ## Technology
@@ -69,6 +72,7 @@ with data-quality tests proving the numbers reconcile end to end.
 | Python 3 + pandas | Bronze ingestion, Silver processing |
 | Docker (PostGIS image) | PostgreSQL 16 + PostGIS database |
 | dbt Core | Staging, marts, data tests, documentation, lineage |
+| Flask + psycopg 3 + Chart.js | Interactive local reporting dashboard (`reporting/dashboard/`) |
 | Git + GitHub Actions | Version control and CI validation |
 
 ## Repository layout
@@ -81,6 +85,8 @@ with data-quality tests proving the numbers reconcile end to end.
 ├── warehouse/          # Gold DDL + loaders (load_*.py)
 ├── road_safety_analytics/  # dbt project (sources, staging, marts, tests)
 ├── pipeline/           # run_pipeline.ps1 end-to-end runner
+├── reporting/          # dashboard_queries.sql + Flask/Chart.js dashboard
+├── docs/screenshots/   # validated portfolio evidence (dbt, graphify, dashboard)
 ├── .github/workflows/  # dbt validation CI
 ├── docs/               # status docs, validation record, recovery guide
 └── requirements.txt
@@ -109,6 +115,9 @@ pip install -r requirements.txt
 pip install 'dbt-core[postgres]'
 # dbt uses ~/.dbt/profiles.yml (postgres target → schema analytics);
 # the profile must point at the .env credentials.
+
+# 5. Reporting dashboard (Flask + psycopg 3 + Chart.js)
+pip install -r reporting/dashboard/requirements.txt
 ```
 
 ## Running the pipeline
@@ -132,6 +141,20 @@ dbt build              # models + all tests
 dbt docs generate      # documentation + lineage
 dbt docs serve         # http://localhost:8080
 ```
+
+### Reporting dashboard (Phase F)
+
+```powershell
+cd reporting
+..\venv\Scripts\python.exe -m dashboard
+# open http://127.0.0.1:5000
+```
+
+The dashboard consumes the four existing analytics marts through five read-only
+JSON endpoints (`/api/overview`, `/api/crash-trends`, `/api/aadt-comparison`,
+`/api/road-network`, `/api/transport-stops`) and never exposes `.env`
+credentials to the browser. Full setup, API contract and validation results:
+`docs/DASHBOARD_DOCUMENTATION.md`. Screenshots: `docs/PORTFOLIO_SCREENSHOTS.md`.
 
 Recovery from a failed step: `docs/PIPELINE_RECOVERY.md`.
 Validation record: `docs/END_TO_END_VALIDATION.md`.

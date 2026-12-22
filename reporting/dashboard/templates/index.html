@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philippine Road Safety &amp; Urban Mobility Dashboard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/charts.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <p class="eyebrow">Metro Manila · Phase F Reporting</p>
+        <h1>Philippine Road Safety &amp; Urban Mobility</h1>
+        <p class="subtitle">Interactive evidence from PSA crash statistics, MMDA AADT traffic volumes, and OpenStreetMap infrastructure.</p>
+      </div>
+      <div class="status-block">
+        <span id="db-status" class="status-chip status-loading">Connecting…</span>
+        <span id="loaded-at" class="loaded-at"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="global-error" class="alert alert-error hidden" role="alert"></div>
+
+    <section id="overview" class="section" aria-labelledby="overview-title">
+      <div class="section-head">
+        <div>
+          <h2 id="overview-title">1. Overview / Key Performance Indicators</h2>
+          <p class="section-note">Reporting periods: crashes 2018–2024 · AADT 2013/2017 → 2023 · OSM extract at ingestion.</p>
+        </div>
+      </div>
+      <div id="kpi-grid" class="kpi-grid" aria-live="polite">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+      <div id="overview-meta" class="meta-strip"></div>
+    </section>
+
+    <section id="crash-trends" class="section" aria-labelledby="crash-title">
+      <div class="section-head">
+        <div>
+          <h2 id="crash-title">2. Annual Road Crash Trends</h2>
+          <p id="crash-note" class="section-note">Annual crash incidents and year-over-year change · PSA OpenSTAT Table 17.9 (Metro Manila, 2018–2024).</p>
+        </div>
+      </div>
+      <div class="chart-grid two-col">
+        <article class="card">
+          <h3>Annual crash cases</h3>
+          <p class="chart-subtitle">Crash incidents per year (units: cases/year)</p>
+          <div class="chart-wrap"><canvas id="crash-line"></canvas></div>
+        </article>
+        <article class="card">
+          <h3>Year-over-year change</h3>
+          <p class="chart-subtitle">Percentage change vs previous year (2018 has no baseline)</p>
+          <div class="chart-wrap"><canvas id="crash-yoy"></canvas></div>
+        </article>
+      </div>
+      <div class="card table-card">
+        <h3>Annual series</h3>
+        <div class="table-scroll"><table id="crash-table"></table></div>
+        <p id="crash-meta" class="table-footnote"></p>
+      </div>
+    </section>
+
+    <section id="aadt-comparison" class="section" aria-labelledby="aadt-title">
+      <div class="section-head">
+        <div>
+          <h2 id="aadt-title">3. AADT Traffic Comparison</h2>
+          <p class="section-note">MMDA AADT Report Tables 1–7 · vehicles/day · negative growth is a legitimate decline.</p>
+        </div>
+      </div>
+      <div class="callout" role="note">
+        <strong>Additivity rule:</strong> detail rows roll up into section totals / subtotals / grand totals.
+        Never combine additive-safe detail rows with aggregate rows. Tables 1–3 repeat the same citywide
+        total; Table 4 uses a 2017 baseline; Tables 5–7 are corridor totals.
+      </div>
+      <h3 class="subheading">Headline totals (grand_total rows only)</h3>
+      <div id="citywide-grid" class="kpi-grid citywide-grid" aria-live="polite"></div>
+
+      <div class="card">
+        <div class="filters">
+          <label>Source table
+            <select id="aadt-table-filter"><option value="all">All tables</option></select>
+          </label>
+          <label>Record type
+            <select id="aadt-type-filter">
+              <option value="detail">detail (additive-safe)</option>
+              <option value="all">all record types</option>
+              <option value="grand_total">grand_total</option>
+              <option value="subtotal">subtotal</option>
+              <option value="section_total">section_total</option>
+            </select>
+          </label>
+          <span id="aadt-count" class="filter-count"></span>
+        </div>
+        <div class="chart-grid two-col">
+          <div>
+            <h3>Baseline vs 2023 AADT</h3>
+            <p class="chart-subtitle">Do not read a combined total across mixed record types</p>
+            <div class="chart-wrap tall"><canvas id="aadt-compare"></canvas></div>
+          </div>
+          <div>
+            <h3>Growth percentage</h3>
+            <p class="chart-subtitle">Source-published growth (negative = decline)</p>
+            <div class="chart-wrap tall"><canvas id="aadt-growth"></canvas></div>
+          </div>
+        </div>
+        <div class="table-scroll"><table id="aadt-table"></table></div>
+        <p id="aadt-meta" class="table-footnote"></p>
+      </div>
+    </section>
+
+    <section id="road-network" class="section" aria-labelledby="road-title">
+      <div class="section-head">
+        <div>
+          <h2 id="road-title">4. Road Network Summary</h2>
+          <p class="section-note">OpenStreetMap Metro Manila study bbox · 218,966 road segments · missing attributes reported, not dropped.</p>
+        </div>
+      </div>
+      <div id="road-coverage" class="kpi-grid compact-grid"></div>
+      <div class="chart-grid two-col">
+        <article class="card">
+          <h3>Road segments by highway class</h3>
+          <p class="chart-subtitle">Top classes by segment count (share of whole network)</p>
+          <div class="chart-wrap tall"><canvas id="road-highway"></canvas></div>
+        </article>
+        <article class="card">
+          <h3>One-way classification</h3>
+          <p class="chart-subtitle">'not_set' = oneway tag absent or empty</p>
+          <div class="chart-wrap"><canvas id="road-oneway"></canvas></div>
+        </article>
+        <article class="card">
+          <h3>Road surface distribution</h3>
+          <p class="chart-subtitle">Read-only aggregate over gold.dim_road_segment · 'not_set' = tag absent</p>
+          <div class="chart-wrap tall"><canvas id="road-surface"></canvas></div>
+        </article>
+        <article class="card">
+          <h3>Attribute completeness</h3>
+          <p class="chart-subtitle">Share of segments with surface / lanes / name tags</p>
+          <div class="chart-wrap"><canvas id="road-coverage-chart"></canvas></div>
+        </article>
+      </div>
+      <p id="road-meta" class="table-footnote"></p>
+    </section>
+
+    <section id="transport-stops" class="section" aria-labelledby="stops-title">
+      <div class="section-head">
+        <div>
+          <h2 id="stops-title">5. Transport Stop Summary</h2>
+          <p class="section-note">OpenStreetMap Metro Manila study bbox · 5,139 stops · 'not_set' = tag absent, kept not discarded.</p>
+        </div>
+      </div>
+      <div id="stops-coverage" class="kpi-grid compact-grid"></div>
+      <div class="chart-grid two-col">
+        <article class="card">
+          <h3>Stops by stop kind</h3>
+          <p class="chart-subtitle">OSM mapping tag describing how the stop is represented</p>
+          <div class="chart-wrap tall"><canvas id="stops-kind"></canvas></div>
+        </article>
+        <article class="card">
+          <h3>Public transport classification</h3>
+          <p class="chart-subtitle">OSM public_transport tag (multi-value tags preserved verbatim)</p>
+          <div class="chart-wrap"><canvas id="stops-class"></canvas></div>
+        </article>
+      </div>
+      <p id="stops-meta" class="table-footnote"></p>
+    </section>
+
+    <footer class="footer">
+      <p>Sources: PSA OpenSTAT · MMDA AADT Report · OpenStreetMap / Geofabrik. Backend: Flask + psycopg 3 reading validated analytics marts. No credentials are exposed to the browser.</p>
+      <p id="limitations-footer" class="limitations"></p>
+    </footer>
+  </main>
+</body>
+</html>
