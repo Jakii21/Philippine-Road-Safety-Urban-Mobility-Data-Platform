@@ -11,6 +11,19 @@ venv/
 *.part
 data/bronze/openstreetmap/**/*.geojson
 
+# Local runtime output
+logs/
+
+# dbt generated output (the dbt project also ignores these locally)
+road_safety_analytics/target/
+road_safety_analytics/logs/
+
+# Graphify runtime caches and cost metadata; curated graph artifacts remain tracked
+graphify-out/cache/
+graphify-out/semantic/
+graphify-out/.graphify_python
+graphify-out/cost.json
+
 # OS / editor
 .DS_Store
 Thumbs.db

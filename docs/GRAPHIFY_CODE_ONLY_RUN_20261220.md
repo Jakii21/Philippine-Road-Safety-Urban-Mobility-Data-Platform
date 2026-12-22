@@ -41,6 +41,20 @@ Rebuild of the project knowledge graph after the core dbt completion
   `validate()`, `build_vehicle_tables()` — i.e. the ingestion and
   Silver builders remain the hub of the codebase.
 
+## Post-commit graph refresh (2026-12-21)
+
+- After the 2026-12-20 commit (`2a8c4988`), graphify re-clustered the
+  curated graph and merged 72 inferred semantic links from the
+  documentation corpus: 569 nodes, 1,075 edges, 29 communities; 93%
+  EXTRACTED and 7% INFERRED (average confidence 0.83), 0% ambiguous,
+  0 token cost.
+- The previous 401-node, code-only graph was preserved under
+  `graphify-out/2026-12-21/` (its `GRAPH_REPORT.md` header still says
+  2026-12-20 because the backup was copied from the pre-refresh build).
+- `graphify update .` confirmed on 2026-12-21 that no code files had
+  changed since the refresh, so the graph stayed current after the
+  portfolio-screenshot additions.
+
 ## Honesty notes
 
 - 15 of 16 `.sql` files yielded no symbols: tree-sitter SQL models

@@ -1,6 +1,6 @@
 {
     "data_layer": "Silver",
-    "built_at": "2026-12-11T18:57:48.889315+08:00",
+    "built_at": "2026-12-21T15:31:06.201459+08:00",
     "source_policy": "Built exclusively from Bronze snapshots under data/bronze/. No PSA API requests, PBF downloads, or PDF re-extractions were performed.",
     "datasets": {
         "psa_road_crashes": {

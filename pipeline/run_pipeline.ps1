@@ -41,7 +41,7 @@ $LogDir = Join-Path $Root 'logs'
 New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
 $LogFile = Join-Path $LogDir ("pipeline_{0}.log" -f (Get-Date -Format 'yyyyMMdd_HHmmss'))
 $StepLog = Join-Path $LogDir 'pipeline_steps.txt'
-Set-Content -Path $StepLog -Value "pipeline run started $(Get-Date -Format ISO8601LongTime)"
+Set-Content -Path $StepLog -Value ("pipeline run started {0}" -f (Get-Date).ToString('o'))
 
 function Step {
     param([string]$Name, [scriptblock]$Command)

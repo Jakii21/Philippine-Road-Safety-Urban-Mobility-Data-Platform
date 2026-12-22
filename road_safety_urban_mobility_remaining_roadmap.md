@@ -189,8 +189,11 @@ dbt docs serve
 -   [ ] Review the dbt documentation website.
 -   [ ] Inspect the lineage graph to confirm the source → staging → mart
     dependencies.
--   [ ] Capture screenshots of the documentation and lineage for the
-    portfolio.
+-   [x] Capture screenshots of the documentation and lineage for the
+    portfolio. (Captured on 2026-12-21 into
+    `docs/screenshots/`: `dbt_docs_home.png`, `dbt_docs_lineage.png`,
+    `graphify_knowledge_graph.png`, `pipeline_validation.png`;
+    index in `docs/PORTFOLIO_SCREENSHOTS.md`.)
 
 ### Phase D --- End-to-end validation
 
@@ -378,7 +381,10 @@ The portfolio is presentation-ready when the reporting layer,
 screenshots, GitHub README, and reproducible execution instructions are
 also complete.
 
-**Current next action (2026-12-20):** Core work is complete and
-committed. Next: pick the reporting tool and build the dashboard on
-`reporting/dashboard_queries.sql`, capture the screenshots, then do
-the final portfolio review from a clean environment.
+**Current next action (2026-12-21):** Core work, portfolio
+screenshots, CI, the pipeline runner and the refreshed knowledge graph
+are committed. Next: decide the Phase F reporting tool (or keep the
+SQL views as the reporting layer), decide the orchestrator question
+for Phase G, review the temporary artifacts (three OSM debug PNGs at
+the root and the graphify AST cache under `graphify-out/cache/`), and
+run the documented workflow from a clean environment.

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Road Safety Platform - Validation Evidence</title>
+<style>
+  body { margin: 0; background: #f4f7fb; color: #172033; font: 20px "Segoe UI", Arial, sans-serif; }
+  main { width: 1450px; margin: 40px auto; }
+  h1 { margin-bottom: 8px; color: #0f3d5e; }
+  .muted { color: #526579; margin-top: 0; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 28px 0; }
+  .card { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px #cbd5e1; }
+  .number { display: block; color: #0b7a75; font-size: 42px; font-weight: 700; margin-top: 8px; }
+  .label { color: #526579; font-size: 17px; }
+  .ok { color: #137333; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 2px 10px #cbd5e1; }
+  th, td { padding: 16px 18px; text-align: left; border-bottom: 1px solid #e5eaf0; }
+  th { background: #0f3d5e; color: white; }
+  .foot { margin-top: 24px; padding: 18px; background: #eaf4f3; border-left: 5px solid #0b7a75; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Philippine Road Safety &amp; Urban Mobility Data Platform</h1>
+  <p class="muted">Reproducible validation evidence · 21 December 2026 · Docker/PostGIS + dbt</p>
+  <div class="grid">
+    <div class="card"><span class="label">PSA crash rows</span><span class="number">7</span><span class="ok">Gold count verified</span></div>
+    <div class="card"><span class="label">MMDA AADT rows</span><span class="number">79</span><span class="ok">Gold count verified</span></div>
+    <div class="card"><span class="label">OSM road segments</span><span class="number">218,966</span><span class="ok">Gold count verified</span></div>
+    <div class="card"><span class="label">OSM transport stops</span><span class="number">5,139</span><span class="ok">Gold count verified</span></div>
+  </div>
+  <table>
+    <thead><tr><th>Validation area</th><th>Result</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>Bronze → Silver → Gold rerun</td><td class="ok">PASS</td><td>pipeline_steps.txt: ingestion skipped intentionally; Silver, Gold DDL and all three Gold loaders completed successfully</td></tr>
+      <tr><td>dbt models and tests</td><td class="ok">64 PASS · 0 WARN · 0 ERROR</td><td>dbt build completed successfully after the rerun</td></tr>
+      <tr><td>Analytical marts</td><td class="ok">4 tables present</td><td>Crash trends, AADT comparison, road network summary and transport-stop summary</td></tr>
+      <tr><td>Reconciliation rules</td><td class="ok">PASS</td><td>AADT double-count guard, growth reconciliation, OSM totals, mart grains and percentage ranges</td></tr>
+    </tbody>
+  </table>
+  <div class="foot"><strong>Source limitations:</strong> PSA OpenSTAT live access remains blocked by HTTP 525; the documented fallback Bronze dataset is used. MMDA negative growth values remain valid declines. OSM missing tags are reported rather than discarded.</div>
+</main>
+</body>
+</html>
