@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philippine Road Safety Dashboard II — Interactive Explorer</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ COMPACT HEADER ============ -->
+<header class="app-header">
+  <div class="header-content">
+    <div class="brand">
+      <div class="brand-icon">🛣️</div>
+      <div>
+        <div class="brand-title">Road Safety Dashboard II</div>
+        <div class="brand-subtitle">Philippine Road Safety &amp; Urban Mobility — Interactive Explorer</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-outline filter-toggle" id="btnToggleFilters" aria-controls="filterSidebar" aria-expanded="false"><span>⚙</span> Filters</button>
+      <button class="btn btn-outline" id="btnRefresh"><span>↻</span> Refresh</button>
+      <button class="btn btn-outline" id="btnPrint"><span>🖨</span> Print</button>
+      <button class="btn btn-primary" id="btnExport"><span>⬇</span> Export</button>
+    </div>
+  </div>
+</header>
+
+<noscript>
+  <div class="app-header" style="background:#dc2626">
+    This dashboard requires JavaScript. Please enable it in your browser and reload the page.
+  </div>
+</noscript>
+
+<!-- ============ PRINT-ONLY BANNER (hidden on screen) ============ -->
+<div class="print-banner">
+  <h1>Road Safety Dashboard II — Print Report</h1>
+  Data sources: PSA OpenSTAT Table 17.9 · MMDA AADT Report (Tables 1–7) · OpenStreetMap (Geofabrik Philippines extract).
+  Embedded snapshot data v1.0.0 — crash rankings are approximations by thoroughfare (crash data has no GPS).
+</div>
+
+<div class="app-shell">
+
+  <!-- ============ FILTER SIDEBAR / SLIDE-OVER DRAWER ============ -->
+  <aside class="filter-sidebar" id="filterSidebar" aria-label="Dashboard filters">
+    <div class="sidebar-head">
+      <span class="sidebar-title">Filters</span>
+      <button class="btn-icon drawer-close" id="btnCloseFilters" aria-label="Close filters">✕</button>
+    </div>
+
+    <div class="filter-group">
+      <label class="filter-label" for="filterView">View</label>
+      <select id="filterView" class="filter-select" aria-label="Filter by road view">
+        <option value="all">All Metro Manila</option>
+        <option value="edsa">EDSA</option>
+        <option value="commonwealth">Commonwealth Avenue</option>
+        <option value="quezon_ave">Quezon Avenue</option>
+        <option value="circumferential">Circumferential Roads</option>
+        <option value="radial">Radial Roads</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label class="filter-label" for="filterVehicle">Vehicle Type</label>
+      <select id="filterVehicle" class="filter-select" aria-label="Filter by vehicle type">
+        <option value="all">All Vehicle Types</option>
+        <option value="Car">Car</option>
+        <option value="PUJ">PUJ</option>
+        <option value="PUB">PUB</option>
+        <option value="Truck">Truck</option>
+        <option value="Trailer">Trailer</option>
+        <option value="Motorcycles">Motorcycles</option>
+        <option value="Tricycles">Tricycles</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label class="filter-label" for="filterRoadClass">Road Class</label>
+      <select id="filterRoadClass" class="filter-select" aria-label="Filter road network by highway class">
+        <option value="all">All Highway Classes</option>
+        <option value="primary">Primary</option>
+        <option value="secondary">Secondary</option>
+        <option value="tertiary">Tertiary</option>
+        <option value="residential">Residential</option>
+        <option value="unclassified">Unclassified</option>
+        <option value="motorway">Motorway</option>
+        <option value="trunk">Trunk</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label class="filter-label" for="filterPeriod">Time Period</label>
+      <select id="filterPeriod" class="filter-select">
+        <option value="2018-2024">2018–2024 (All Years)</option>
+        <option value="2018-2020">2018–2020</option>
+        <option value="2021-2024">2021–2024</option>
+      </select>
+    </div>
+
+    <button class="btn btn-outline btn-reset" id="btnResetFilters">↺ Reset all</button>
+    <div class="filter-hint" id="filterHint">Filters apply across all charts. Change any dropdown to explore.</div>
+  </aside>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- ============ DATA AREA ============ -->
+  <main class="dashboard-main">
+
+    <!-- Compact KPI row -->
+    <section class="kpi-grid" id="kpiGrid">
+      <!-- KPI cards injected by JS -->
+    </section>
+
+    <!-- Capped analysis grid -->
+    <div class="dashboard-grid">
+
+      <!-- Card 1: Comparative View (Dual Axis) -->
+      <section class="chart-card wide">
+        <div class="card-header">
+          <h2 class="card-title">Comparative View: Crashes vs Traffic Growth</h2>
+          <p class="card-subtitle">Dual-axis overlay. Traffic ↑ + crashes ↑ → intervention; traffic ↑ + crashes ↓ → improvement.</p>
+          <div class="card-actions">
+            <button class="btn-icon" title="Insight"><span>💡</span></button>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartComparative"></canvas>
+        </div>
+        <div class="chart-insight" id="insightComparative">
+          <span class="insight-badge">INSIGHT</span>
+          <span id="insightComparativeText">Loading insight…</span>
+        </div>
+      </section>
+
+      <!-- Card 2: Data Quality Gap -->
+      <section class="chart-card">
+        <div class="card-header">
+          <h2 class="card-title">Data Quality Gap</h2>
+          <p class="card-subtitle">"Not set" = missing data. Shows where site inspections are most needed.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartQualityGap"></canvas>
+        </div>
+        <div class="chart-insight" id="insightQualityGap">
+          <span class="insight-badge">GAP</span>
+          <span id="insightQualityGapText">Loading…</span>
+        </div>
+      </section>
+
+      <!-- Card 3: Crashes per Kilometer (Geography) -->
+      <section class="chart-card wide">
+        <div class="card-header">
+          <h2 class="card-title">Most Dangerous Roads — Crashes per Kilometer</h2>
+          <p class="card-subtitle">Ranked by crash density (crashes ÷ road length). Road-network lengths used as a proxy; crash data has no GPS.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartDangerRoads"></canvas>
+        </div>
+        <div class="chart-insight" id="insightDangerRoads">
+          <span class="insight-badge">PRIORITY</span>
+          <span id="insightDangerRoadsText">Loading…</span>
+        </div>
+      </section>
+
+      <!-- Card 4: Crash Trends by Year -->
+      <section class="chart-card">
+        <div class="card-header">
+          <h2 class="card-title">Annual Crash Trends</h2>
+          <p class="card-subtitle">Year-over-year incidents · PSA OpenSTAT Table 17.9.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartCrashTrends"></canvas>
+        </div>
+      </section>
+
+      <!-- Card 5: AADT Growth by Road -->
+      <section class="chart-card">
+        <div class="card-header">
+          <h2 class="card-title">AADT Traffic Growth (2013 → 2023)</h2>
+          <p class="card-subtitle">Traffic change by MMDA source table and thoroughfare.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartAadtGrowth"></canvas>
+        </div>
+      </section>
+
+      <!-- Card 6: Road Network Composition -->
+      <section class="chart-card">
+        <div class="card-header">
+          <h2 class="card-title">Road Network by Highway Class</h2>
+          <p class="card-subtitle">Segment count and attribute coverage for OSM road classes.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartRoadNetwork"></canvas>
+        </div>
+      </section>
+
+      <!-- Card 7: Transport Stops -->
+      <section class="chart-card">
+        <div class="card-header">
+          <h2 class="card-title">Public Transport Stops</h2>
+          <p class="card-subtitle">Stop-type mix and public_transport tag coverage.</p>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chartTransportStops"></canvas>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="app-footer">
+  <div class="footer-content">
+    <div class="footer-note">
+      <strong>Sources:</strong> PSA OpenSTAT Table 17.9 · MMDA AADT (Tables 1–7) · OpenStreetMap (Geofabrik Philippines)
+    </div>
+    <div class="footer-limitation">
+      ⚠️ Crash data has no GPS. Thoroughfare rankings are approximations using road-network lengths.
+    </div>
+    <div class="footer-generated">
+      Dashboard II · Native browser dashboard · <span id="footerTime"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
