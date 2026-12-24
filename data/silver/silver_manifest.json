@@ -1,6 +1,6 @@
 {
     "data_layer": "Silver",
-    "built_at": "2026-12-21T15:31:06.201459+08:00",
+    "built_at": "2026-12-22T23:49:17.690328+08:00",
     "source_policy": "Built exclusively from Bronze snapshots under data/bronze/. No PSA API requests, PBF downloads, or PDF re-extractions were performed.",
     "datasets": {
         "psa_road_crashes": {
@@ -47,8 +47,8 @@
                 "source_file": "str",
                 "extracted_at": "str"
             },
-            "bytes": 14597,
-            "sha256": "1848938cb1df1fd1c8b48ffdd889d22ead33044b22634143e3368c684c2c0d9e"
+            "bytes": 14600,
+            "sha256": "81f6922b078e413345038e69ec1b740731a914404b024637dc4081e69f04c5a3"
         },
         "osm_roads": {
             "output": "data/silver/openstreetmap/roads.parquet",

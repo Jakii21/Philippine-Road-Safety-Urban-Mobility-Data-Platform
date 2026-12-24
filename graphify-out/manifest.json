@@ -446,12 +446,6 @@
     "ast_hash": "83002ea5db332b40a385c8bc35c52169",
     "semantic_hash": "83002ea5db332b40a385c8bc35c52169"
   },
-  "Final Architecture.md": {
-    "mtime": 1797660827.0056403,
-    "seen": 1797701422.6031468,
-    "ast_hash": "ede116209a5ddabd285987c2e6fe6306",
-    "semantic_hash": "ede116209a5ddabd285987c2e6fe6306"
-  },
   "INGESTION_MODULE_DOCUMENTATION.md": {
     "mtime": 1796980583.7599049,
     "seen": 1797701422.6031485,
@@ -544,10 +538,11 @@
     "ast_empty": true
   },
   "data/silver/silver_manifest.json": {
-    "mtime": 1797838266.2030888,
-    "seen": 1797839056.1208549,
-    "ast_hash": "b30ce9ea534f132d73731c93877fb10c",
-    "semantic_hash": ""
+    "mtime": 1797955456.229273,
+    "seen": 1798090537.9629154,
+    "ast_hash": "26c5c45d9b3ef34a0159b9bcec052934",
+    "semantic_hash": "26c5c45d9b3ef34a0159b9bcec052934",
+    "ast_empty": true
   },
   "docker-compose.yml": {
     "mtime": 1797062432.022531,
@@ -646,8 +641,8 @@
     "semantic_hash": "7d174e48960a273afe6ee34054daaaa2"
   },
   "docs/WAREHOUSE_LOADING_STATUS.md": {
-    "mtime": 1797661455.7802572,
-    "seen": 1797701422.603173,
+    "mtime": 1797963156.4230547,
+    "seen": 1798090537.9839208,
     "ast_hash": "6ce979e4f7e8a07b2f7d8cb42bf64817",
     "semantic_hash": "6ce979e4f7e8a07b2f7d8cb42bf64817"
   },
@@ -659,9 +654,9 @@
   },
   "pipeline/run_pipeline.ps1": {
     "mtime": 1797838667.0716307,
-    "seen": 1797839056.1209784,
+    "seen": 1798090537.9723508,
     "ast_hash": "d18b0fdd6de41c4131e89aba5234b673",
-    "semantic_hash": ""
+    "semantic_hash": "d18b0fdd6de41c4131e89aba5234b673"
   },
   "road_safety_analytics/dbt_project.yml": {
     "mtime": 1797699048.2503693,
@@ -819,12 +814,6 @@
     "ast_hash": "05dfe8373039c15db9d3d30974b32477",
     "semantic_hash": "05dfe8373039c15db9d3d30974b32477"
   },
-  "road_safety_urban_mobility_remaining_roadmap.md": {
-    "mtime": 1797839528.4269242,
-    "seen": 1797949399.9862251,
-    "ast_hash": "ceeea5240d12fc1888102b3bfe30fdb8",
-    "semantic_hash": ""
-  },
   "docs/PORTFOLIO_SCREENSHOTS.md": {
     "mtime": 1797949205.8172038,
     "seen": 1797949399.9861867,
@@ -863,75 +852,76 @@
   },
   "reporting/dashboard/__init__.py": {
     "mtime": 1797948670.1434302,
-    "seen": 1797949399.9860284,
+    "seen": 1798090537.9742062,
     "ast_hash": "c220882a907ad11cfdb9917d8323f634",
-    "semantic_hash": ""
+    "semantic_hash": "c220882a907ad11cfdb9917d8323f634"
   },
   "reporting/dashboard/__main__.py": {
     "mtime": 1797949018.4712093,
-    "seen": 1797949399.9860318,
+    "seen": 1798090537.974209,
     "ast_hash": "f115f5df33e1870169ae3a5c32945633",
-    "semantic_hash": ""
+    "semantic_hash": "f115f5df33e1870169ae3a5c32945633"
   },
   "reporting/dashboard/api/__init__.py": {
     "mtime": 1797948670.1444433,
-    "seen": 1797949399.986034,
+    "seen": 1798090537.9742122,
     "ast_hash": "d0a7e83810ec5f4271f02ee7ebd2369a",
-    "semantic_hash": ""
+    "semantic_hash": "d0a7e83810ec5f4271f02ee7ebd2369a"
   },
   "reporting/dashboard/api/routes.py": {
     "mtime": 1797948670.1538353,
-    "seen": 1797949399.986036,
+    "seen": 1798090537.9742153,
     "ast_hash": "9b74c4a142d62200f7454d7f0c5ba5f8",
-    "semantic_hash": ""
+    "semantic_hash": "9b74c4a142d62200f7454d7f0c5ba5f8"
   },
   "reporting/dashboard/app.py": {
     "mtime": 1797949018.4722083,
-    "seen": 1797949399.9860377,
+    "seen": 1798090537.974218,
     "ast_hash": "24d5abd627213f96d6508b91e54aa4f6",
-    "semantic_hash": ""
+    "semantic_hash": "24d5abd627213f96d6508b91e54aa4f6"
   },
   "reporting/dashboard/config.py": {
     "mtime": 1797948645.9641452,
-    "seen": 1797949399.9860396,
+    "seen": 1798090537.974221,
     "ast_hash": "66ed6ee8eda8447abd0d1caf7e46660f",
-    "semantic_hash": ""
+    "semantic_hash": "66ed6ee8eda8447abd0d1caf7e46660f"
   },
   "reporting/dashboard/db.py": {
     "mtime": 1797948645.9641452,
-    "seen": 1797949399.9860413,
+    "seen": 1798090537.974224,
     "ast_hash": "17c8e13a2137ec7445a5d2168a79cedc",
-    "semantic_hash": ""
+    "semantic_hash": "17c8e13a2137ec7445a5d2168a79cedc"
   },
   "reporting/dashboard/static/css/style.css": {
     "mtime": 1797948722.8634808,
-    "seen": 1797949399.98605,
+    "seen": 1798090537.974227,
     "ast_hash": "c479b918277dc16c40f1a4ddf2d5e0d2",
-    "semantic_hash": ""
+    "semantic_hash": "c479b918277dc16c40f1a4ddf2d5e0d2",
+    "ast_empty": true
   },
   "reporting/dashboard/static/js/charts.js": {
     "mtime": 1797949008.861287,
-    "seen": 1797949399.9860516,
+    "seen": 1798090537.97423,
     "ast_hash": "01365de63278763f56729bbf165c5192",
-    "semantic_hash": ""
+    "semantic_hash": "01365de63278763f56729bbf165c5192"
   },
   "reporting/dashboard/static/js/dashboard.js": {
     "mtime": 1797949300.496119,
-    "seen": 1797949399.9860535,
+    "seen": 1798090537.9742332,
     "ast_hash": "a0dd3bfbe3cab561daaaff9d9ffef30f",
-    "semantic_hash": ""
+    "semantic_hash": "a0dd3bfbe3cab561daaaff9d9ffef30f"
   },
   "reporting/dashboard/static/vendor/chart.umd.min.js": {
     "mtime": 1797948687.4754233,
-    "seen": 1797949399.9860551,
+    "seen": 1798090537.9742362,
     "ast_hash": "9568f48f80c164cf2ecc437e0072f930",
-    "semantic_hash": ""
+    "semantic_hash": "9568f48f80c164cf2ecc437e0072f930"
   },
   "reporting/dashboard/tests/test_api.py": {
     "mtime": 1797948825.6689494,
-    "seen": 1797949399.9860573,
+    "seen": 1798090537.9742396,
     "ast_hash": "98ccee6a5b3cd9756843c91da1b200bb",
-    "semantic_hash": ""
+    "semantic_hash": "98ccee6a5b3cd9756843c91da1b200bb"
   },
   "docs/DASHBOARD_DOCUMENTATION.md": {
     "mtime": 1797949184.1864612,
@@ -985,6 +975,80 @@
     "mtime": 1797949109.959789,
     "seen": 1797949399.9862492,
     "ast_hash": "c9320fbbd4d45371f3d5580496c00977",
+    "semantic_hash": ""
+  },
+  "data/bronze/ingestion_manifest_20261222_234908.json": {
+    "mtime": 1797955456.3540606,
+    "seen": 1798090537.9530847,
+    "ast_hash": "8888492b31efd7978a8d5460e100c731",
+    "semantic_hash": "8888492b31efd7978a8d5460e100c731",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_1_metadata_20261222_234837.json": {
+    "mtime": 1797955456.3571024,
+    "seen": 1798090537.9538894,
+    "ast_hash": "26fe39cee2344743cc117d1bbdd42d30",
+    "semantic_hash": "26fe39cee2344743cc117d1bbdd42d30",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_2_metadata_20261222_234839.json": {
+    "mtime": 1797955456.3591123,
+    "seen": 1798090537.9546273,
+    "ast_hash": "a47934211daed7e1c3d6e5386a052dcc",
+    "semantic_hash": "a47934211daed7e1c3d6e5386a052dcc",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_3_metadata_20261222_234843.json": {
+    "mtime": 1797955456.3606205,
+    "seen": 1798090537.955226,
+    "ast_hash": "eb5882c313cea6e05af767452e255c8d",
+    "semantic_hash": "eb5882c313cea6e05af767452e255c8d",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_4_metadata_20261222_234848.json": {
+    "mtime": 1797955456.3629768,
+    "seen": 1798090537.9566135,
+    "ast_hash": "dd1b8042169d4a76d145dc5ac44ceb10",
+    "semantic_hash": "dd1b8042169d4a76d145dc5ac44ceb10",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_5_metadata_20261222_234854.json": {
+    "mtime": 1797955456.366143,
+    "seen": 1798090537.95736,
+    "ast_hash": "1ee0a7ac911e019cb368812185e00181",
+    "semantic_hash": "1ee0a7ac911e019cb368812185e00181",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_6_metadata_20261222_234900.json": {
+    "mtime": 1797955456.3682258,
+    "seen": 1798090537.9580133,
+    "ast_hash": "e55f4cbd5659fb72d0dc737ba33f18ff",
+    "semantic_hash": "e55f4cbd5659fb72d0dc737ba33f18ff",
+    "ast_empty": true
+  },
+  "data/bronze/mmda/table_7_metadata_20261222_234906.json": {
+    "mtime": 1797955456.3779151,
+    "seen": 1798090537.959202,
+    "ast_hash": "30f5f534b17daf1923e04f21fc134b53",
+    "semantic_hash": "30f5f534b17daf1923e04f21fc134b53",
+    "ast_empty": true
+  },
+  "Development Reviewer/SENIOR_ARCHITECT_REVIEW.md": {
+    "mtime": 1798091798.188915,
+    "seen": 1798103640.374182,
+    "ast_hash": "d1863029a78c6ad076d2b839e8ed71af",
+    "semantic_hash": ""
+  },
+  "Development Reviewer/road_safety_urban_mobility_remaining_roadmap.md": {
+    "mtime": 1797839528.4269242,
+    "seen": 1798103640.3741875,
+    "ast_hash": "ceeea5240d12fc1888102b3bfe30fdb8",
+    "semantic_hash": ""
+  },
+  "docs/Final Architecture.md": {
+    "mtime": 1797660827.0056403,
+    "seen": 1798103640.3742106,
+    "ast_hash": "ede116209a5ddabd285987c2e6fe6306",
     "semantic_hash": ""
   }
 }
