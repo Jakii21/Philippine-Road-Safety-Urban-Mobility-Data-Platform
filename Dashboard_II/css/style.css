@@ -28,14 +28,14 @@
   --radius-sm: 10px;
   --transition: all 0.2s ease;
   --max-width: 1600px;
-  --header-h: 34px;
+  --header-h: 30px;
   --sidebar-w: 212px;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; font-size: 14.4px; overflow-x: hidden; color-scheme: dark; }
-/* 14.4px = 90% of the 16px base → page fits the screen at browser 90% zoom,
+html { scroll-behavior: smooth; font-size: 12.8px; overflow-x: hidden; color-scheme: dark; }
+/* 12.8px = 80% of the 16px base → 10% more reduction on top of the 90% fit,
    uniformly scaling every rem-sized UI element.
    color-scheme: dark → native form controls (select arrows, dropdown lists,
    scrollbars) render in dark mode instead of falling back to white */
@@ -338,15 +338,21 @@ body {
 }
 
 /* ---------- Responsive Analysis Grid (no forced stacking) ---------- */
+/* Deterministic column counts — auto-fit left empty cells on wide screens
+   whenever a row's items didn't fill every auto column. */
 .dashboard-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.7rem;
+}
+
+@media (min-width: 1200px) {
+  .dashboard-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* Hard cap on every analysis container */
 .chart-card {
-  height: 260px;
+  height: auto;
   background: var(--bg-card);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -401,16 +407,20 @@ body {
   text-overflow: ellipsis;
 }
 
-/* Definite card height makes flex:1 safe — no resize feedback loop */
+/* Definite wrapper height makes the layout stable — card height is derived,
+   not fixed, so cards shrink to their content with no dead space */
 .chart-wrapper {
   position: relative;
-  flex: 1 1 0;
+  flex: 0 0 auto;
+  height: 168px;
   min-height: 0;
   padding: 0.25rem 0.4rem;
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
+.chart-card.wide .chart-wrapper { height: 190px; }
 
 .chart-wrapper canvas {
   max-height: 100%;
@@ -506,6 +516,9 @@ body {
 /* ---------- Drawer Mode (≤1199px): filters leave the flow entirely ---------- */
 @media (max-width: 1199px) {
   .app-shell { grid-template-columns: minmax(0, 1fr); }
+  /* With only 2 columns a span-2 card forces auto-placement gaps, so wide
+     cards fall back to a single column and the rows pack cleanly. */
+  .chart-card.wide { grid-column: span 1; }
   .filter-toggle, .drawer-close { display: inline-flex; }
   .drawer-close {
     background: rgba(255, 255, 255, 0.06);
