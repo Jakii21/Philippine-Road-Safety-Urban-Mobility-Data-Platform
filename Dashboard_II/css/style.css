@@ -34,9 +34,11 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; font-size: 14.4px; overflow-x: hidden; }
+html { scroll-behavior: smooth; font-size: 14.4px; overflow-x: hidden; color-scheme: dark; }
 /* 14.4px = 90% of the 16px base → page fits the screen at browser 90% zoom,
-   uniformly scaling every rem-sized UI element */
+   uniformly scaling every rem-sized UI element.
+   color-scheme: dark → native form controls (select arrows, dropdown lists,
+   scrollbars) render in dark mode instead of falling back to white */
 
 body {
   width: 100%;
